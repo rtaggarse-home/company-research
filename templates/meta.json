@@ -1,0 +1,10 @@
+{
+  "ticker": "",
+  "name": "",
+  "industry": "",
+  "first_analyzed": "YYYY-MM-DD",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {"date": "YYYY-MM-DD", "type": "baseline", "triggers": ["VOL"], "version_file": "versions/YYYY-MM-DD.md"}
+  ]
+}
