@@ -1,1 +1,2 @@
 date,ticker,run_type,triggers,result,notes
+2026-11-27,NVDA,baseline,MANUAL_PILOT,ok,Pilot; EARN_PRE (11-16) and EARN_POST (11-18) would have fired; 2-sigma not computed
