@@ -5,6 +5,23 @@
   "first_analyzed": "2026-11-27",
   "last_vol_trigger_quarter": null,
   "runs": [
-    {"date": "2026-11-27", "type": "baseline", "triggers": ["MANUAL_PILOT"], "version_file": "versions/2026-11-27.md", "notes": "Pilot run. 2-sigma test not computed; VOL likely fired 2026-11-12. last_vol_trigger_quarter left null until verified."}
+    {
+      "date": "2026-11-27",
+      "type": "baseline",
+      "triggers": [
+        "MANUAL_PILOT"
+      ],
+      "version_file": "versions/2026-11-27.md",
+      "notes": "Pilot run. 2-sigma test not computed; VOL likely fired 2026-11-12. last_vol_trigger_quarter left null until verified."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "update",
+      "triggers": [
+        "MANUAL_TEMPLATE_UPDATE"
+      ],
+      "version_file": "versions/2026-11-30.md",
+      "notes": "Added Prevailing Narrative and Bull/Bear Pitches; trimmed older sections. VOL likely fired 2026-11-05; last_vol_trigger_quarter left null until verified."
+    }
   ]
 }

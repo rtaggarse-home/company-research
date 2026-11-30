@@ -47,8 +47,18 @@ For each candidate:
 - **Stock-price move:** what moved, when, how much, and the most likely cause with sources. If the
   cause is unclear, say so; do not speculate.
 
+### Prevailing narrative
+- Describe the zeitgeist and consensus view: sell-side stance (rating split, target range/median),
+  how the market frames the stock, and the 4–6 key drivers being watched.
+- Use current sources only (check dates; discard stale articles from prior years).
+
+### Bull/Bear pitches
+- Strongest bull case and strongest bear case, each 3–4 points, each with citations.
+- Make each case the best version its proponents would argue, not a strawman. Do not pick a side.
+
 ### Output rules
-- Strict two pages (~900–1,100 words including the Five Forces table).
+- Strict two pages (~1,100–1,200 words excluding URLs, including the Five Forces table).
+  Trim older sections before exceeding two pages.
 - Every factual claim has a source link. Prefer primary sources (SEC filings, company IR).
 - This is research, not investment advice. No buy/sell/hold language.
 

@@ -28,6 +28,14 @@
 ## Stock-price move
 {{what happened, likely cause, sources — or "cause unclear"}}
 
+## Prevailing narrative
+{{consensus/zeitgeist: sell-side stance, how the market frames the stock; then 4–6 key drivers}}
+
+## Bull/Bear pitches
+**Bull case:** {{3–4 cited points}}
+
+**Bear case:** {{3–4 cited points}}
+
 ## Questions to dig into
 - {{...}}
 
