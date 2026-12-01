@@ -5,6 +5,22 @@
   "first_analyzed": "2026-11-30",
   "last_vol_trigger_quarter": null,
   "runs": [
-    {"date": "2026-11-30", "type": "baseline", "triggers": ["EARN_PRE"], "version_file": "versions/2026-11-30.md"}
+    {
+      "date": "2026-11-30",
+      "type": "baseline",
+      "triggers": [
+        "EARN_PRE"
+      ],
+      "version_file": "versions/2026-11-30.md"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "update",
+      "triggers": [
+        "EARN_POST"
+      ],
+      "version_file": "versions/2026-12-01.md",
+      "notes": "Q3 FY27 reported Dec 1 after close: rev $834M +12%, Q4 EPS guide $0.97-0.99 below ~$1.03 consensus, FY27 raised. Dec 1 close $206.28; AH $188.73 (-8.5%) per Company Chronicle; AH moves thin/unverified. Call transcript, analyst target changes and Permiso close not found."
+    }
   ]
 }
