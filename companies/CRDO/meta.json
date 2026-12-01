@@ -1,0 +1,16 @@
+{
+  "ticker": "CRDO",
+  "name": "Credo Technology Group Holding Ltd",
+  "industry": "data-center-connectivity-semiconductors",
+  "first_analyzed": "2026-11-30",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {
+      "date": "2026-11-30",
+      "type": "baseline",
+      "triggers": ["EARN_PRE"],
+      "version_file": "versions/2026-11-30.md",
+      "notes": "Earnings Dec 1 after close, call 5pm ET (Credo IR). Market cap not verified."
+    }
+  ]
+}
