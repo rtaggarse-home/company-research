@@ -1,0 +1,16 @@
+# Industry: Online Vehicle Auctions and Salvage Remarketing — Five Forces
+**Version:** BASELINE 2026-11-30 · **Used by:** CPRT · **Refresh by:** 2027-02-28
+
+Scope: online and physical auctions that remarket insurance total-loss (salvage), dealer, fleet and used vehicles; US and international. Main players: Copart, IAA (owned by RB Global) and, in dealer wholesale, ACV (now owned by Copart). Other names such as Cox Automotive's Manheim and Openlane are background knowledge, not sourced here.
+
+| Force | Rating | Evidence |
+|---|---|---|
+| **Supplier power** | **Medium** | Sellers (insurers, dealers, fleets) supply the vehicles, and large insurers can move volume. Copart said domestic insurance units fell 7.5% in Q4 FY26, and that excluding one lost customer, domestic insurance assignments would have risen 2.3% ([call highlights, MarketBeat](https://www.marketbeat.com/instant-alerts/transcript-copart-q4-earnings-call-highlights-2026-09-10/)). Land and facilities are a real cost input: US facility cost per unit rose 14.2% in Q4 (same source). |
+| **Threat of new entrants** | **Low-Medium** | The physical network is a barrier: Copart plans to use its 275+ locations as staging for ACV vehicles ([TIKR](https://www.tikr.com/blog/copart-stock-jumps-revenue-beat-acv-acquisition)). Digital dealer-to-dealer platforms are easier to start, which is why ACV was bought. Zoning and capital needs for salvage yards are background knowledge (unverified). |
+| **Buyer power** | **Low-Medium** | Buyers (dealers, dismantlers, exporters, rebuilders) bid against each other, so price is set by auction. International buyers were 38.2% of vehicles sold in FY26, which widens the bidder pool ([Investing.com](https://www.investing.com/news/earnings/copart-earnings-ahead-acv-integration-and-margin-recovery-in-focus-93CH-5056261)). Insurers, as sellers, hold the leverage on fees (see supplier power). |
+| **Threat of substitutes** | **Low** | Insurers need somewhere to sell total-loss vehicles, so no direct substitute exists. Demand is helped by total-loss frequency of 23.3% in calendar Q2 2026, a record for that quarter, with repair costs up over 50% from 2019 ([Trefis](https://www.trefis.com/stock/cprt/articles/622235/what-just-happened-to-copart-stock/2026-11-03)). Insurers could, in theory, build their own channels (unverified). |
+| **Rivalry** | **Medium** | The US salvage market is essentially a two-player field, with IAA the main rival. One 2025 article says an investor left Copart over IAA's "more aggressive pricing" and the loss of a national carrier contract, but does not say the contract went to IAA ([Simply Wall St via Webull](https://www.webull.com/news/14079510593881088)). Rivalry is more intense in dealer wholesale, where Copart has just entered via ACV ([Copart](https://www.financialcontent.com/article/bizwire-2026-10-16-copart-completes-acquisition-of-acv)). |
+
+**Verdict:** structurally attractive (scarce physical network, a near-duopoly and rising total-loss frequency), but insurer concentration and rising yard costs show that profit is contestable.
+
+*Source-quality note: competitor share data was not found in a primary source; rivalry and entrant ratings lean on Copart disclosures and secondary articles. Follow-up: RB Global/IAA filings.*
