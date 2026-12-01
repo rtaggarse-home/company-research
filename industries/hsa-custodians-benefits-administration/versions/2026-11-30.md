@@ -1,0 +1,16 @@
+# Industry: HSA Custodians and Benefits Administration — Five Forces
+**Version:** BASELINE 2026-11-30 · **Used by:** HQY · **Refresh by:** 2027-02-28
+
+Scope: non-bank custodians and banks that hold health savings accounts (HSAs) and administer related consumer-directed benefits, sold mainly through employers, health plans and brokers, and also directly to individuals.
+
+| Force | Rating | Evidence |
+|---|---|---|
+| **Supplier power** | **Medium** | The scarce inputs are deposits and rates. Providers earn custodial revenue on HSA cash, so earnings depend on the yield they can lock in. HealthEquity has about $3B of forward Treasury contracts at roughly 3.9% and $2.3B of cash repricing in FY27 ([Nasdaq call summary](https://www.nasdaq.com/articles/healthequity-q2-earnings-call-highlights)). Partner banks and investment platforms are suppliers (unverified detail). |
+| **Threat of new entrants** | **Medium** | Regulatory licensing (bank or non-bank custodian status) and scale in processing are barriers. Large brokerages are already in: Fidelity ranked best for spending accounts and HSA Bank best for investing ([PSCA, citing Morningstar](https://www.psca.org/news/psca-news/2026/9/fidelity-hsa-bank-ranked-as-best-hsa-providers-morningstar/)). The 2025 tax law widened HSA eligibility (bronze ACA plans), which may attract entrants ([NAPA](https://www.napa-net.org/news/2026/9/which-hsa-providers-stand-out-as-the-best-morningstar-weighs-in/)). |
+| **Buyer power** | **Medium-High** | Employers, health plans and brokers choose the custodian and can run RFPs. Zacks flags pricing pressure from WEX and UnitedHealth's Optum ([Zacks](https://www.zacks.com/stock/news/2984014/hqy-up-157-in-3-months-as-hsa-growth-builds-can-the-rally-continue)). Account holders can move too: Fidelity paid 1.82% on all balances against 0.75% or less at others ([NAPA](https://www.napa-net.org/news/2026/9/which-hsa-providers-stand-out-as-the-best-morningstar-weighs-in/)). Switching costs and renewals above 90% limit churn ([Nasdaq](https://www.nasdaq.com/articles/healthequity-q2-earnings-call-highlights)). |
+| **Threat of substitutes** | **Low-Medium** | HSAs have unusual tax treatment, so substitutes are partial: FSAs, HRAs and ordinary savings accounts (background knowledge, unverified). High-deductible plans are growing in popularity ([NAPA](https://www.napa-net.org/news/2026/9/which-hsa-providers-stand-out-as-the-best-morningstar-weighs-in/)), which supports demand. |
+| **Rivalry** | **Medium-High** | Competition is on price, rates, investment menus and service. Morningstar says consolidation is rising and 7 of 11 providers now offer brokerage windows ([NAPA](https://www.napa-net.org/news/2026/9/which-hsa-providers-stand-out-as-the-best-morningstar-weighs-in/)). The market is growing, though: $192B in assets and 42.6M accounts at June 30, 2026, up 20% and 7% ([Devenir via PlanSponsor](https://www.plansponsor.com/hsa-assets-reach-nearly-192b-at-mid-year-2026/)). |
+
+**Verdict:** attractive growth and sticky accounts, but profits depend on interest-rate-linked custodial spreads and face pressure from brokerage-scale rivals and large buyers.
+
+*Source-quality note: provider-level market share was not found in a primary source. Follow-up: Devenir's provider rankings and competitor filings.*
