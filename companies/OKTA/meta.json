@@ -1,0 +1,10 @@
+{
+  "ticker": "OKTA",
+  "name": "Okta, Inc.",
+  "industry": "identity-and-access-management-software",
+  "first_analyzed": "2026-11-30",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {"date": "2026-11-30", "type": "baseline", "triggers": ["EARN_PRE"], "version_file": "versions/2026-11-30.md"}
+  ]
+}
