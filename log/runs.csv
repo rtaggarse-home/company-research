@@ -7,3 +7,4 @@ date,ticker,run_type,triggers,result,notes
 2026-11-30,CRDO,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 AMC; mkt cap unverified"
 2026-11-30,MDB,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 AMC; mkt cap unverified"
 2026-11-30,CPRT,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 BMO; mkt cap unverified"
+2026-11-30,TCOM,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 AMC; mkt cap unverified"
