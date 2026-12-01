@@ -1,0 +1,15 @@
+{
+  "ticker": "BOX",
+  "name": "Box, Inc.",
+  "industry": "enterprise-content-management-software",
+  "first_analyzed": "2026-12-01",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {
+      "date": "2026-12-01",
+      "type": "baseline",
+      "triggers": ["EARN_POST"],
+      "version_file": "versions/2026-12-01.md"
+    }
+  ]
+}
