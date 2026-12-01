@@ -1,0 +1,10 @@
+{
+  "ticker": "BMO",
+  "name": "Bank of Montreal",
+  "industry": "canadian-banks",
+  "first_analyzed": "2026-12-01",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {"date": "2026-12-01", "type": "baseline", "triggers": ["EARN_PRE"], "version_file": "versions/2026-12-01.md"}
+  ]
+}
