@@ -8,9 +8,20 @@
     {
       "date": "2026-11-30",
       "type": "baseline",
-      "triggers": ["EARN_PRE"],
+      "triggers": [
+        "EARN_PRE"
+      ],
       "version_file": "versions/2026-11-30.md",
       "notes": "Earnings Dec 1 after close, call 5pm ET (Credo IR). Market cap not verified."
+    },
+    {
+      "date": "2026-12-01",
+      "type": "update",
+      "triggers": [
+        "EARN_POST"
+      ],
+      "version_file": "versions/2026-12-01.md",
+      "notes": "Q2 FY27 results Dec 1: rev $540.2M (+101.5%), non-GAAP EPS $1.36, Q3 guide $645-655M, GM 65-67%. After-hours ~-9.5% per single aggregator (Finexus); cause, call remarks, analyst reactions not found. Market cap from nexqual Dec 1 morning page, unverified."
     }
   ]
 }
