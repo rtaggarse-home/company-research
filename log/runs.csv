@@ -11,3 +11,8 @@ date,ticker,run_type,triggers,result,notes
 2026-11-30,RBRK,baseline,EARN_POST,ok,"EARN_POST reported Nov 30 AMC; mkt cap unverified"
 2026-11-30,HQY,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 AMC; mkt cap unverified"
 2026-11-30,NIO,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 BMO; mkt cap unverified"
+2026-11-30,GTLB,none,EARN_PRE,deferred_cap,"Beyond 10-new-baseline cap; mkt cap ~$8.58B stale snapshot"
+2026-11-30,BOX,none,EARN_PRE,deferred_cap,"Beyond 10-new-baseline cap; mkt cap ~$5.89B stale snapshot"
+2026-11-30,NCNO,none,EARN_PRE,deferred_cap,"Beyond 10-new-baseline cap; mkt cap ~$2.30B stale snapshot"
+2026-11-30,ASAN,none,EARN_PRE,deferred_cap,"Beyond 10-new-baseline cap; mkt cap ~$1.96B stale snapshot"
+2026-11-30,VOL-screen,none,VOL,unverified,"No price-history source to compute 2-sigma; large Nov 30 movers (PANW NET WDC STX BE CRWD) not tested"
