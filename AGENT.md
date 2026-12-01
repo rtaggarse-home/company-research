@@ -24,9 +24,22 @@ Rules:
   `log/runs.csv` with result `unverified` and move on.
 - Record where each trigger's data came from (source + URL).
 
+### Daily limits and priority
+- **Classify each candidate:** NEW if `companies/<TICKER>/current.md` does not exist (baseline
+  needed); UPDATE if it does.
+- **New-analysis cap:** write at most **10 NEW baselines per day**. **Updates are NOT capped.**
+- **Priority:** order all candidates by market cap, largest first (use market cap as of today's close).
+  Work through the list in that order. UPDATES are always run. NEW candidates are run in
+  market-cap order until 10 baselines have been written.
+- **Overflow (new candidates beyond the 10th):** do not analyze them. Log each in `log/runs.csv`
+  with result `deferred_cap` and its triggers. A deferred company's `VOL` allowance is NOT consumed
+  (do not set `last_vol_trigger_quarter`). Deferred companies are not carried over to the next day;
+  they are only analyzed again if they trigger again.
+- Record the day's total: new written, updates written, deferred.
+
 ## 2. Per-company analysis
 
-For each candidate:
+For each candidate (in the priority order above):
 
 1. If `companies/<TICKER>/current.md` does NOT exist -> BASELINE run (full two-pager).
 2. If it exists -> UPDATE run: read `current.md`, research only what changed, revise the

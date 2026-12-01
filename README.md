@@ -14,6 +14,6 @@ templates/                                 report + metadata templates
 ```
 
 Screening: US, >= $1B market cap; trigger on a >2σ daily move (max once per quarter),
-earnings expected tomorrow, or earnings reported yesterday.
+earnings expected tomorrow, or earnings reported yesterday. Max 10 new analyses per day (updates uncapped); candidates processed largest market cap first.
 
 Research summaries only; not investment advice.
