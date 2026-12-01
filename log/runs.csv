@@ -10,3 +10,4 @@ date,ticker,run_type,triggers,result,notes
 2026-11-30,TCOM,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 AMC; mkt cap unverified"
 2026-11-30,RBRK,baseline,EARN_POST,ok,"EARN_POST reported Nov 30 AMC; mkt cap unverified"
 2026-11-30,HQY,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 AMC; mkt cap unverified"
+2026-11-30,NIO,baseline,EARN_PRE,ok,"EARN_PRE Dec 1 BMO; mkt cap unverified"
