@@ -1,65 +1,74 @@
-# Bank of Montreal (BMO) — BASELINE 2026-12-01
+# Bank of Montreal (BMO) — UPDATE 2026-12-02
 
-**Triggers:** `EARN_PRE` · **Market cap:** about US$111.8B (CompaniesMarketCap, Nov 2026; Nasdaq US$111.86B at Nov 19) · **Industry:** [canadian-banks](../../../industries/canadian-banks/five-forces.md)
-**Previous version:** none (baseline)
+**Triggers:** `EARN_POST` · **Market cap:** about US$111.8B (CompaniesMarketCap, Nov 2026, price US$160.84; Nasdaq US$111.86B at Nov 19; no Dec 1-2 figure found) · **Industry:** [canadian-banks](../../../industries/canadian-banks/five-forces.md)
+**Previous version:** 2026-12-01
 
-*Trigger source: BMO reports fiscal Q4 2026 on Wed Dec 2 at about 6:00 a.m. ET, call at 8:15 a.m. ET ([BMO media advisory](https://www.placera.se/pressmeddelanden/bank-of-montreal-media-advisory-bmo-financial-group-to-announce-its-fourth-quarter-and-fiscal-2026-results-20261105)). Market cap: [CompaniesMarketCap](https://companiesmarketcap.com/bank-of-montreal/marketcap/), replacing the stale ~$120B; US$118.52B on Oct 26 ([StockAnalysis](https://stockanalysis.com/stocks/bmo/)).*
+*Trigger source: BMO released Q4 FY2026 results on Dec 2, 2026 ([BMO 6-K, SEC](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)), confirming it reported as scheduled. Market cap: [CompaniesMarketCap](https://companiesmarketcap.com/bank-of-montreal/marketcap/).*
+
+## What changed since 2026-12-01
+- **Q4 reported (Dec 2):** adjusted EPS C$3.74 (+14%), in line with the C$3.73–3.74 consensus quoted in previews (my comparison); reported EPS C$3.40; adjusted net income C$2,760M (+10%) ([BMO 6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)). Q3 adjusted EPS was C$3.96, so Q4 is lower sequentially ([Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)).
+- **Returns:** adjusted ROE 13.2% (Q3: 14.0%; year ago 11.8%); reported ROE 12.0%. CET1 13.0%, unchanged from Q3 ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)).
+- **Credit:** PCL C$718M vs C$755M a year ago and C$722M in Q3 ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm); [Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)).
+- **Segments (adjusted):** Canadian P&C C$1,005M (+28%); U.S. Banking C$959M (+10%); Wealth C$454M (+14%); Capital Markets C$526M (-2%), so the Q3 trading surge did not extend ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)).
+- **Dividend raised** to C$1.77 for Q1 FY2027 from C$1.71 (+4%; +6% year on year) ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)); previews had said the dividend usually rises with Q4.
+- **Buyback:** 7.1M shares repurchased in Q4 at an average C$241.38 (Q3: 3.8M at C$239.37) ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)). Whether the new 25M-share program was approved was not confirmed in sections read.
+- **Outlook:** CEO Darryl White credited "disciplined execution against our March Investor Day commitments"; BMO "enters 2027 in a position of strength"; no numerical FY2027 targets in the portion read ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)).
+- **Share reaction: not yet found.** No Dec 2 price or analyst-reaction source located.
 
 ## Snapshot
-BMO is a Toronto-based bank with Canadian P&C, U.S. Banking, Wealth Management and Capital Markets. Q3 FY26 (quarter ended Jul 31): adjusted net income C$2,859M (+19%), adjusted EPS C$3.96 (+22%), adjusted ROE 14.0%, CET1 13.0%. Reported EPS was C$2.38 (ROE 8.4%) after a C$962M after-tax charge tied to selling its Transportation Finance and Vendor Finance businesses ([BMO Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)).
+BMO is a Toronto-based bank with Canadian P&C, U.S. Banking, Wealth Management and Capital Markets. FY2026: adjusted net income C$10.9B, adjusted EPS C$14.85, adjusted ROE 13.3%; reported EPS C$12.70 after a Q3 C$962M after-tax charge on selling Transportation Finance and Vendor Finance ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm); [Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)).
 
 ## Industry: Five Forces
 | Force | Rating | Evidence |
 |---|---|---|
 | Supplier power | Low–Medium | Funding priced off a Bank of Canada that hiked to 2.5% on Oct 28 ([Rio Times](https://www.riotimesonline.com/bank-of-canada-rate-hike-explained-2026/)) |
-| Threat of new entrants | Low | Six large banks dominate; scale arrives by acquisition ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)) |
+| Threat of new entrants | Low | Six large banks dominate ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)) |
 | Buyer power | Medium | Commercial pipelines "at historic levels"; clients negotiate ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005)) |
-| Threat of substitutes | Low–Medium | Payments to specialists (Moneris sale); CEO flags AI-agent risks ([StockAnalysis](https://stockanalysis.com/stocks/bmo/)) |
-| Rivalry | Medium | Trading and deals lifted results and are expected to slow ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)) |
+| Threat of substitutes | Low–Medium | Payments to specialists (Moneris sale) ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/10/rbc-bmo-to-sell-moneris-to-francisco-partners-in-2-billion-deal)) |
+| Rivalry | Medium | Trading and deals lifted results and are slowing ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)) |
 
-**Verdict:** concentrated and structurally profitable, but cyclical on credit and capital markets. Detail: [industry file](../../../industries/canadian-banks/five-forces.md).
+**Verdict:** concentrated and structurally profitable, but cyclical on credit and capital markets. Detail: [industry file](../../../industries/canadian-banks/five-forces.md) (Dec 1, within 90 days).
 
 ## Executive strategy
-At its March Investor Day BMO committed to raise ROE and accelerate growth; the Q3 release says it is following through, with priorities of profitable loan growth, investment in talent, technology and AI, and returning capital while keeping CET1 strong. CEO Darryl White said every business segment delivered record pre-provision pre-tax earnings ([BMO Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)). A preview cites a 15% ROE target for U.S. Banking in fiscal 2027 ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005)); U.S. ROE was 9.8% against a 12% target ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)). Actions match the strategy: pruning the U.S. footprint and non-core finance units while buying back stock. BMO repurchased 3.8M shares at an average C$239.37 and intends to set up a new buyback of up to 25M shares, pending approvals; the quarterly dividend is flat at C$1.71 ([BMO Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)). Management changes: Tim Cox heads the U.S. business from Nov 1 (about Oct 22, per [StockAnalysis](https://stockanalysis.com/stocks/bmo/); not verified against a primary source).
+March Investor Day commitments: raise ROE and accelerate growth through profitable loan growth, investment in talent, technology and AI, and capital return ([Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)). Q4 delivered adjusted ROE of 13.2% against a Q3 figure of 14.0%, with record pre-provision pre-tax earnings in each operating group, a higher dividend and doubled buyback pace ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)). Divestitures continue (138 U.S. branches sold Sep 4; finance units). A preview cited a 15% U.S. Banking ROE target for FY2027 against 9.8% in Q3 ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005); [StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)). Tim Cox took over the U.S. business from Nov 1 (~Oct 22, [StockAnalysis](https://stockanalysis.com/stocks/bmo/); not verified against a primary source). Actions match the stated strategy.
 
 ## Recent developments (last ~90 days)
-- Aug 10 — BMO and RBC agree to sell Moneris to Francisco Partners for about C$2B ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/10/rbc-bmo-to-sell-moneris-to-francisco-partners-in-2-billion-deal)); BMO's share of proceeds not verified.
-- Aug 25 — Q3: adjusted EPS C$3.96 vs C$3.74 consensus; revenue C$9.90B vs C$9.70B; provisions C$722M vs C$797M a year earlier ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005)).
-- Sep 4 — Sale of 138 U.S. branches to First-Citizens completed ([StockAnalysis](https://stockanalysis.com/stocks/bmo/)).
+- Aug 10 — Moneris sale agreed with RBC for about C$2B ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/10/rbc-bmo-to-sell-moneris-to-francisco-partners-in-2-billion-deal)).
+- Aug 25 — Q3 beat: adjusted EPS C$3.96 vs C$3.74 consensus ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005)).
+- Sep 4 — U.S. branch sale to First-Citizens completed ([StockAnalysis](https://stockanalysis.com/stocks/bmo/)).
 - Oct 28 — Bank of Canada hike to 2.5% ([Rio Times](https://www.riotimesonline.com/bank-of-canada-rate-hike-explained-2026/)).
-- Nov 17 — Raymond James (Buy) trims target to US$184 from US$187; Desjardins (Hold) US$182 on Nov 12 ([StockAnalysis ratings](https://stockanalysis.com/stocks/bmo/ratings/)).
-- Dec 2 — Q4 results; consensus EPS C$3.73–3.74 vs C$3.28 a year ago, revenue C$9.93B ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005); [BNN Bloomberg](https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/)).
+- Dec 2 — Q4 in line, dividend up to C$1.77 ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)).
 
 ## Stock-price move
-The NYSE price went from US$170.48 on Oct 26 to US$156.29 at the Nov 20 close (-2.83% that day), about -8% ([StockAnalysis](https://stockanalysis.com/stocks/bmo/); [ratings page](https://stockanalysis.com/stocks/bmo/ratings/)); the market cap fell from US$118.52B to about US$111.8B. On Nov 17 BMO fell 2% with TD and RBC, as oil rose and investors worried about energy-driven inflation and the rate hike ([Trading Economics](https://tradingeconomics.com/canada/stock-market/news/601962)). The cause of the Nov 20 drop is not established. Still, the TSX shares were up 26.2% year to date at Nov 27, the strongest of the three banks ([BNN Bloomberg](https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/)). The stock has risen on 7 of its last 8 report days ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
+Pre-results: NYSE US$170.48 on Oct 26 to about US$160.84 in the CompaniesMarketCap snapshot (Nov, undated; Nov 20 close US$156.29 per earlier version), roughly -6% to -8% ([StockAnalysis](https://stockanalysis.com/stocks/bmo/); [CompaniesMarketCap](https://companiesmarketcap.com/bank-of-montreal/marketcap/)). TSX shares were up 26.2% year to date at Nov 27 ([BNN Bloomberg](https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/)). The Dec 2 reaction was not found; cause of the late-Nov decline is not established.
 
 ## Prevailing narrative
-**Framing: a turnaround that has re-rated, now asked to prove it is durable.** StockAnalysis showed a Hold consensus from 15 analysts and an average target of US$168.51, about 1% below the Oct 26 price ([StockAnalysis](https://stockanalysis.com/stocks/bmo/)); the median and rating counts were not available, and the figure is likely stale. Of the eight most recent actions, four are Buy and four Hold, with targets from US$159 to US$189 ([ratings](https://stockanalysis.com/stocks/bmo/ratings/)). EPS and revenue estimates have drifted lower ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005)).
+**Framing: a re-rated turnaround that printed an in-line quarter.** StockAnalysis (Oct 27, likely stale): Hold, 15 analysts, average target US$168.51; recent actions split four Buy, four Hold with targets US$159–189; median not available ([StockAnalysis](https://stockanalysis.com/stocks/bmo/); [ratings](https://stockanalysis.com/stocks/bmo/ratings/)). The stock trades 39% above its five-year median P/E ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)). Post-results target changes not found.
 **Drivers watched:**
-1. A fourth straight beat against C$3.73–3.74 EPS.
-2. Whether trading and deals (+45% adjusted in Q3) hold up; the CEO said that pace may be hard to keep ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
-3. Provisions: management expects troubled-loan provisions in line with Q3, and BMO assumed flat rates in its loss forecast (same source).
-4. U.S. Banking ROE progress and new leadership.
-5. Buyback approval, the dividend (usually raised with Q4) and CET1 at 13.0%.
-6. Cost and divestiture follow-through.
+1. Capital Markets after a flat Q4 (Q3 trading was +45%).
+2. U.S. Banking ROE (adjusted earnings C$959M) and new leadership.
+3. Provisions near C$720M with rates rising.
+4. CET1 at 13.0% versus buyback pace and the divestiture proceeds.
+5. Delivery on FY2027 Investor Day targets.
+6. Dividend growth (+6% year on year).
 
 ## Bull/Bear pitches
-**Bull case: execution is finally showing in the numbers.**
-- Adjusted EPS +22%, ROE 14.0% vs 12.0%, and every segment at record pre-provision earnings ([BMO Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)).
-- U.S. commercial loan problems appear to be behind it, and provisions fell year on year ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
-- Capital return: a new buyback of up to 25M shares, a 5% higher dividend year on year, and divestitures that free capital ([BMO Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)).
-- Commercial pipelines at "historic levels" and a history of rising on report days ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005)).
+**Bull case: Investor Day commitments being met.**
+- Adjusted EPS +14%, ROE 13.2% versus 11.8%, and record pre-provision earnings in each group ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)).
+- Capital return stepped up: 7.1M shares bought back (Q3: 3.8M) and dividend +6% year on year with CET1 held at 13.0% ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)).
+- Canadian P&C +28% and Wealth +14% on an adjusted basis, with provisions below a year ago ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)).
+- Commercial pipelines "at historic levels" ([Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005)).
 
-**Bear case: priced for the turnaround, with sustainability doubts.**
-- The CEO flagged that the trading pace may be hard to maintain, and estimates are drifting lower ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/); [Investing.com](https://www.investing.com/news/earnings/bank-of-montreal-earnings-on-deck-can-capital-markets-momentum-hold-93CH-5059005)).
-- Much of the Q3 beat came from capital markets, and U.S. ROE of 9.8% is well below a 12% target ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
-- The stock trades 39% above its five-year median P/E, and the average analyst target sat below the price in October ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/); [StockAnalysis](https://stockanalysis.com/stocks/bmo/)).
-- Rate hikes and Canada–U.S. trade uncertainty may delay credit normalisation ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)).
+**Bear case: peak-quarter signals and a full valuation.**
+- Adjusted EPS fell from C$3.96 to C$3.74 and ROE from 14.0% to 13.2%; Capital Markets adjusted earnings fell 2% year on year ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm); [Q3 release](https://newsroom.bmo.com/2026-08-25-BMO-Financial-Group-Reports-Third-Quarter-2026-Results)).
+- The CEO had warned the Q3 trading pace may be hard to maintain; EPS merely matched consensus ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
+- Valuation 39% above five-year median P/E; average target was below price in October ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/); [StockAnalysis](https://stockanalysis.com/stocks/bmo/)).
+- Corporate Services loss widened to C$339M reported (C$184M adjusted) ([6-K](https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm)); rate hikes and trade uncertainty may delay credit normalisation ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)).
 
 ## Questions to dig into
-- Does management reaffirm the 15% U.S. ROE target for fiscal 2027, and what is the path?
-- What do the sale proceeds and branch sale do to CET1 and buyback pace?
-- How much of the Q4 trading result is repeatable?
-- What dividend decision comes with results?
+- What drove the wider Corporate Services loss and the C$155M gap between reported and adjusted?
+- Is the 15% U.S. ROE target for FY2027 reaffirmed, and what is the path?
+- Was the 25M-share buyback approved, and what CET1 is targeted?
+- How repeatable is Capital Markets after a flat quarter?
 
-*Research summary, not investment advice. Analyst data is from aggregators and may be stale; the median target was not found. Market cap is a third-party aggregate.*
+*Research summary, not investment advice. The 6-K was read only in part (first 100,000 characters). Analyst data is from aggregators and may be stale. Market cap is a third-party aggregate.*
