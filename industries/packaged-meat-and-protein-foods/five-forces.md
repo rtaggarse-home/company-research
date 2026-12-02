@@ -1,0 +1,16 @@
+# Industry: Packaged Meat and Protein Foods — Five Forces
+**Version:** BASELINE 2026-12-02 · **Used by:** HRL · **Refresh by:** 2027-03-02
+
+Scope: US branded and value-added protein foods (processed pork, turkey, chicken and beef products, deli meats, pepperoni, nut and snack brands) sold through grocery, mass, club and foodservice channels, plus export sales.
+
+| Force | Rating | Evidence |
+|---|---|---|
+| **Supplier power** | **Medium** | Principal inputs are pork, turkey, beef, chicken and nuts; commodity prices swing margins, and Hormel hedges only a portion of anticipated purchases ([FY25 10-K summary](https://www.stocktitan.net/sec-filings/HRL/10-k-hormel-foods-corp-de-files-annual-report-106fda1962a4.html)). In FY26 Q3 pork fell while beef stayed a headwind, and turkey yields suffered from heat and feed conversion ([Q3 call summary](https://ca.investing.com/news/company-news/hormel-foods-corp-hrl-q3-2026-earnings-call-highlights-eps-growth-and-raised-guidance-amid--4820390)). |
+| **Threat of new entrants** | **Low** | Competition rests on price, quality, brand identification, line breadth and service ([10-K summary](https://www.stocktitan.net/sec-filings/HRL/10-k-hormel-foods-corp-de-files-annual-report-106fda1962a4.html)); plants, food-safety regulation, retailer relationships and brands such as SPAM, Planters and Jennie-O are barriers. Private label and regional producers are the realistic challengers (not quantified here). |
+| **Buyer power** | **High** | Walmart was 15.6% of Hormel's FY25 gross sales and the top five customers about 38% ([10-K summary](https://www.stocktitan.net/sec-filings/HRL/10-k-hormel-foods-corp-de-files-annual-report-106fda1962a4.html)). Q3 Retail volume fell 9% as consumers stayed under pressure ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm)). |
+| **Threat of substitutes** | **High** | Hormel names beef, chicken, fish, nuts and plant-based proteins as competing products ([10-K summary](https://www.stocktitan.net/sec-filings/HRL/10-k-hormel-foods-corp-de-files-annual-report-106fda1962a4.html)); Q3 volume weakness followed earlier pricing actions per a [Zacks preview](https://finance.yahoo.com/markets/stocks/articles/hormel-foods-q4-earnings-horizon-123000409.html). |
+| **Rivalry** | **High** | Hormel primarily competes with pork and turkey manufacturers plus national and regional producers of other proteins ([10-K summary](https://www.stocktitan.net/sec-filings/HRL/10-k-hormel-foods-corp-de-files-annual-report-106fda1962a4.html)). Foodservice showed a twelfth straight quarter of organic growth while Retail shrank, so competition is uneven by channel ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm)). |
+
+**Verdict:** a mature, concentrated-customer industry where branded and value-added products earn better margins than commodity meat, but input-cost swings, retailer leverage and substitutes keep structural profitability moderate.
+
+*Source-quality note: no market-share figures were verified; the 10-K is for fiscal 2025 (filed Dec 2025) and was read through a secondary summary.*
