@@ -1,0 +1,10 @@
+{
+  "ticker": "ULTA",
+  "name": "Ulta Beauty, Inc.",
+  "industry": "specialty-beauty-retail",
+  "first_analyzed": "2026-12-02",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {"date": "2026-12-02", "type": "baseline", "triggers": ["EARN_PRE"], "version_file": "versions/2026-12-02.md"}
+  ]
+}
