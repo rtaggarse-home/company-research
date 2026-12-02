@@ -1,64 +1,72 @@
-# Bank of Nova Scotia (BNS) — BASELINE 2026-12-01
+# Bank of Nova Scotia (BNS) — UPDATE 2026-12-02
 
-**Triggers:** `EARN_PRE` · **Market cap:** about US$103.5B (CompaniesMarketCap, Nov 28; Nasdaq US$104.21B) · **Industry:** [canadian-banks](../../../industries/canadian-banks/five-forces.md)
-**Previous version:** none (baseline)
+**Triggers:** `EARN_POST` · **Market cap:** about US$103.5B (CompaniesMarketCap, Nov 28 close; Nasdaq US$104.21B; pre-results, no Dec 1-2 figure found) · **Industry:** [canadian-banks](../../../industries/canadian-banks/five-forces.md)
+**Previous version:** 2026-12-01
 
-*Trigger source: Scotiabank reports fiscal Q4 2026 on Wed Dec 2 at about 5:30 a.m. ET, call at 7:15 a.m. ET ([InvestingNews release](https://investingnews.com/scotiabank-to-announce-fourth-quarter-2026-results/)). Market cap: [CompaniesMarketCap](https://companiesmarketcap.com/scotiabank/marketcap/), replacing the stale ~$112B.*
+*Trigger source: Scotiabank filed its Q4 FY2026 results on Dec 2, 2026 ([Scotiabank 6-K, SEC](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm)). Market cap: [CompaniesMarketCap](https://companiesmarketcap.com/scotiabank/marketcap/).*
+
+## What changed since 2026-12-01
+- **Q4 reported (Dec 2):** net income C$2,778M vs C$2,206M; adjusted EPS C$2.16 vs C$1.93, matching the LSEG average estimate ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm); [Investment Executive/CP](https://www.investmentexecutive.com/news/industry/scotiabank-reports-2-78b-q4-net-income-up-from-2-21b-a-year-ago/)). Q3 adjusted EPS was C$2.28, so Q4 is lower sequentially (my comparison).
+- **Returns and capital softened:** adjusted ROE 13.4% (Q3: 14.2%, above the 14% target); CET1 12.7%, down from 13.1% in Q3 and 13.2% a year ago ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm)). Jefferies noted it is the first Big Six bank below 13% and considers it adequately capitalised ([Yahoo Finance](https://ca.finance.yahoo.com/news/scotiabank-beats-credit-loss-expectations-160400623.html)).
+- **Credit better than feared:** PCL C$991M (51 bp; Q3: 56 bp) vs about C$1.1B expected ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm); [Yahoo Finance](https://ca.finance.yahoo.com/news/scotiabank-beats-credit-loss-expectations-160400623.html)).
+- **Segments:** Canadian Banking C$1,101M; International C$644M (Q3: C$766M); Wealth C$536M (Q3: C$518M); Global Banking and Markets C$525M (Q3: C$647M) ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm)). The capital-markets record did not repeat, as the preview feared.
+- **Capital return:** 8.8M shares repurchased in Q4; C$8.8B returned via buybacks and dividends in FY2026; no new dividend declaration seen in the excerpt read ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm)). No restructuring or legal items in Q4 (Q4 2025 had C$373M); the Chile tax item flagged pre-results was not confirmed in the sections read.
+- **Outlook:** CEO Scott Thomson: "2026 was a very strong year" and the bank enters 2027 "with significant momentum"; priorities "remain ahead of the plan" from investor day ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm); [Investment Executive](https://www.investmentexecutive.com/news/industry/scotiabank-reports-2-78b-q4-net-income-up-from-2-21b-a-year-ago/)). Jefferies expects ROE above 14% by Q4 FY2027, raised its target by 2 to 118 (currency not stated in the source), and said Scotiabank must "string together some solid quarters in International."
+- **Share reaction: not yet found.** A page snapshot showed BNS -0.63% intraday but is of unknown timing ([Yahoo Finance](https://ca.finance.yahoo.com/news/scotiabank-beats-credit-loss-expectations-160400623.html)).
 
 ## Snapshot
-Scotiabank is a Toronto-based bank with Canadian Banking, International Banking (Latin America focus), Global Wealth Management and Global Banking and Markets, and total assets of about C$1.5T at Jul 31 ([Scotiabank 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000127956926000993/ex991.htm)). Q3 FY26: net income C$2.95B vs C$2.53B, adjusted EPS C$2.28 vs C$1.88 (analysts expected C$2.10), revenue C$10.54B ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/25/scotiabank-reports-295b-q3-profit-up-from-253b-a-year-ago/)). Adjusted ROE was 14.2%, CET1 13.1% (-20 bp quarter on quarter) and the PCL ratio 56 bp ([Scotiabank Q3 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm)).
+Scotiabank is a Toronto-based bank with Canadian Banking, International Banking (Latin America focus), Global Wealth Management and Global Banking and Markets; total assets were about C$1.5T at Jul 31 ([Q3 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000127956926000993/ex991.htm)). FY2026 Q4: revenue C$10.17B (vs C$9.8B), reported EPS C$2.15, adjusted ROE 13.4% ([Investment Executive](https://www.investmentexecutive.com/news/industry/scotiabank-reports-2-78b-q4-net-income-up-from-2-21b-a-year-ago/); [6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm)).
 
 ## Industry: Five Forces
 | Force | Rating | Evidence |
 |---|---|---|
 | Supplier power | Low–Medium | Funding priced off a Bank of Canada that hiked to 2.5% on Oct 28 ([Rio Times](https://www.riotimesonline.com/bank-of-canada-rate-hike-explained-2026/)) |
 | Threat of new entrants | Low | Six large banks dominate ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)) |
-| Buyer power | Medium | Scotiabank targets small-business and commercial clients, who negotiate ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/25/scotiabank-reports-295b-q3-profit-up-from-253b-a-year-ago/)) |
+| Buyer power | Medium | Commercial and small-business clients negotiate ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/25/scotiabank-reports-295b-q3-profit-up-from-253b-a-year-ago/)) |
 | Threat of substitutes | Low–Medium | Payments moving to specialists ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/10/rbc-bmo-to-sell-moneris-to-francisco-partners-in-2-billion-deal)) |
-| Rivalry | Medium | Record trading and deals drove beats and are expected to slow ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)) |
+| Rivalry | Medium | Trading and deals drove beats and are slowing ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)) |
 
-**Verdict:** concentrated and structurally profitable, but cyclical on credit and capital markets. Detail: [industry file](../../../industries/canadian-banks/five-forces.md).
+**Verdict:** concentrated and structurally profitable, but cyclical on credit and capital markets. Detail: [industry file](../../../industries/canadian-banks/five-forces.md) (Dec 1, within 90 days).
 
 ## Executive strategy
-CEO Scott Thomson said Q3 exceeded the 14% ROE target, crediting margin and fee gains, and sees growth in infrastructure, pipelines and defence plus small-business and commercial clients as the U.S. relationship evolves; he called the new U.S. tariffs "manageable" ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/25/scotiabank-reports-295b-q3-profit-up-from-253b-a-year-ago/)). He expects more capital to be deployed across the business (same source). The shape is a pivot to North America: Q1 FY26 included a C$434M loss on selling Colombia, Costa Rica and Panama operations, Canadian Banking had a fifth straight quarter of margin expansion, and the bank repurchased 8.6M shares and returned C$6.3B year to date ([Scotiabank Q3 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm)). It also holds a KeyCorp stake that adds about C$96M to Q4 earnings ([Scotiabank 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000127956926000993/ex991.htm)). Actions match the strategy; a commentator remains on the sidelines "until the restructuring is complete" ([Motley Fool Canada](https://www.fool.ca/2026/11/12/canadian-bank-stocks-in-late-2026-which-to-buy-and-which-to-skip/)).
+Thomson's pivot to North America continues: Q1 FY26 included a C$434M loss on selling Colombia, Costa Rica and Panama operations, Canadian Banking has expanded margin for consecutive quarters, and the bank raised its buyback limit to 40M shares from 15M in early October ([Q3 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm); [StockAnalysis](https://stockanalysis.com/stocks/bns/), approximate date). The Q4 release says the bank will keep strong capital ratios in 2027 while optimising capital deployment ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm)). Actions match the stated strategy, though the CET1 drop to 12.7% (from 13.1%) shows buybacks and the SRT are consuming capital; whether CET1 stabilises is the test.
 
 ## Recent developments (last ~90 days)
-- Aug 25 — Q3 beat; records in Global Wealth (C$518M, AUM +16% to C$474B) and Global Banking and Markets (C$647M, +37%); International C$766M (+8%); Canadian Banking C$1,071M (+12%) ([Scotiabank Q3 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm)). Jefferies called it an "impressive beat" but doubted the full beat would show in valuation ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/25/scotiabank-reports-295b-q3-profit-up-from-253b-a-year-ago/)).
-- Oct 28 — Scotiabank raised its prime rate to 4.7% from 4.45% after the Bank of Canada hike; and plans a synthetic risk transfer on US$2B of loans (approx. dates per [StockAnalysis](https://stockanalysis.com/stocks/bns/); not verified against a primary source).
-- Nov 17 — Raymond James raises its target to C$142.50 from C$139 (same source).
-- Pre-Q4 disclosure — A Chile corporate tax cut will force a one-time deferred-tax write-down of about C$55M in Q4 ([Scotiabank 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000127956926000993/ex991.htm)).
-- Dec 2 — Q4 results; consensus EPS C$2.16 vs C$1.93 a year ago ([BNN Bloomberg](https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/)).
+- Aug 25 — Q3 beat with records in Wealth and Global Banking and Markets ([Q3 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm)).
+- Oct 28–29 — Prime rate raised to 4.7%; plan for an SRT on US$2B of loans (~dates, [StockAnalysis](https://stockanalysis.com/stocks/bns/); not verified against a primary source).
+- Nov 17 — Raymond James (Outperform) lifts target to C$142.50 from C$139 (same source).
+- Dec 2 — Q4 in line on EPS, better on provisions, weaker on capital and International ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm)).
 
 ## Stock-price move
-BNS shares were up 19.1% year to date at Nov 27 ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)); the TSX price was C$131.36 on Nov 12, up 45.2% over a year ([Motley Fool Canada](https://www.fool.ca/2026/11/12/canadian-bank-stocks-in-late-2026-which-to-buy-and-which-to-skip/)). On the NYSE the stock traded at US$86.10 intraday on Nov 19 (-1.4%), against a 52-week range of US$65.99–96.85 ([StockAnalysis](https://stockanalysis.com/stocks/bns/)), and its market cap was about US$103.5B on Nov 28, so it sits roughly 11% below the 52-week high (my calculation from aggregator prices). No single-day shock was identified. The sector fell on Nov 17 as oil rose and inflation and rate concerns weighed on banks ([Trading Economics](https://tradingeconomics.com/canada/stock-market/news/601962)); that article names BMO, TD and RBC, not Scotiabank, so Scotiabank's specific move is not established.
+Pre-results: TSX shares up 19.1% year to date at Nov 27 ([BNN Bloomberg](https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/)); NYSE US$86.10 on Nov 19 (-1.4%) against a 52-week range of US$65.99–96.85 and US$84.94 on Nov 28 ([StockAnalysis](https://stockanalysis.com/stocks/bns/); [CompaniesMarketCap](https://companiesmarketcap.com/scotiabank/marketcap/)). The Dec 2 reaction was not found in sources reviewed; the only datapoint is an undated -0.63% quote. Cause of any move is therefore unestablished.
 
 ## Prevailing narrative
-**Framing: the re-rating story of the group, still the cheapest on earnings but with the most credit risk.** StockAnalysis showed a Hold consensus from 13 analysts and an average target of US$89.82, about 4% above the Nov 19 price ([StockAnalysis](https://stockanalysis.com/stocks/bns/)); the median and full rating counts were not available. Of the eight latest actions (Aug–Sep), six were Hold and two Buy, with targets from US$86 to US$109 ([ratings](https://stockanalysis.com/stocks/bns/ratings/), Sep 21, stale). Scotiabank beat estimates four quarters in a row and trades at about 14.5x adjusted earnings, tied for the lowest of the six, yet about 42% above its five-year median P/E ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
+**Framing: a turnaround that delivered an in-line quarter; now judged on International and capital.** Consensus per StockAnalysis (Nov 19): Hold, 13 analysts, average target US$89.82 ([StockAnalysis](https://stockanalysis.com/stocks/bns/)); median and rating counts not available, and post-results revisions were not found beyond Jefferies. Valuation: about 14.5x earnings, yet 42% above its five-year median ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)); the same author ranked it sixth of six banks (opinion).
 **Drivers watched:**
-1. Whether record capital markets (C$647M) repeat; analyst Mike Rizvanovic calls the quarter "challenging" ([BNN Bloomberg](https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/)).
-2. Provisions: the highest rate of the six, with about 61% of troubled loans in International ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
-3. CET1 after the 20 bp Q3 drop, buybacks and the planned SRT.
-4. International restructuring, the Chile charge and KeyCorp.
-5. Canadian Banking margins after rate hikes.
-6. Dividend: usually raised in spring, so none expected at Q4 (StockTrades).
+1. International earnings rebuilding after the sequential fall (Jefferies).
+2. CET1 at 12.7% and buyback pace.
+3. Capital-markets run-rate after C$525M.
+4. Provisions (51 bp) with rates rising; a further BoC move is expected Dec 9 ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
+5. Path to ROE above 14% in FY2027.
+6. Dividend decision (typically spring; none seen at Q4).
 
 ## Bull/Bear pitches
-**Bull case: restructured, returning capital and still cheap.**
-- ROE of 14.2% now above the 14% target; every segment grew; two records in Q3 ([Scotiabank Q3 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm)).
-- Four consecutive beats, with Q3 adjusted EPS C$2.28 against C$2.10 expected ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/25/scotiabank-reports-295b-q3-profit-up-from-253b-a-year-ago/); [StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
-- Provisions are expected to edge lower, and the PCL ratio fell 10 bp in Q3 ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty); [6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm)).
-- Capital return is large (C$6.3B year to date) and the KeyCorp stake and an SRT add flexibility ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm)).
+**Bull case: ahead of plan, credit clean, capital returned.**
+- Management says priorities are ahead of the investor-day plan, with adjusted EPS up 12% year on year ([Investment Executive](https://www.investmentexecutive.com/news/industry/scotiabank-reports-2-78b-q4-net-income-up-from-2-21b-a-year-ago/)).
+- PCL of C$991M beat the roughly C$1.1B expected and the ratio fell to 51 bp ([Yahoo Finance](https://ca.finance.yahoo.com/news/scotiabank-beats-credit-loss-expectations-160400623.html)).
+- C$8.8B returned in FY2026 and an enlarged buyback limit ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm)).
+- Jefferies sees ROE above 14% by Q4 FY2027 and treats Q4 as a possible temporary setback ([Yahoo Finance](https://ca.finance.yahoo.com/news/scotiabank-beats-credit-loss-expectations-160400623.html)).
 
-**Bear case: a capital-markets-flattered beat with the weakest credit book.**
-- Jefferies noted much of the Q3 beat came from capital markets ([BNN Bloomberg](https://www.bnnbloomberg.ca/business/company-news/2026/08/25/scotiabank-reports-295b-q3-profit-up-from-253b-a-year-ago/)).
-- The highest provision rate of the six and heavy International exposure to troubled loans ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
-- CET1 fell 20 bp, partly from a recalled SRT, and a Chile tax charge of about C$55M hits Q4 ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm); [pre-Q4 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000127956926000993/ex991.htm)).
-- Rates and trade: Reuters says higher rates add credit concern, and Scotiabank's own analyst notes "modest concerns" about credit losses ([Reuters via Kitco](https://www.kitco.com/news/off-the-wire/2026-12-01/canadas-big-banks-expected-wrap-year-soft-note-amid-trade-uncertainty)).
+**Bear case: soft sequentially, thinner capital, unproven International.**
+- Adjusted ROE fell to 13.4% from 14.2%, below the 14% target, and Global Banking and Markets fell to C$525M from C$647M ([6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm); [Q3 6-K](https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm)).
+- CET1 of 12.7% is the lowest among Big Six reporters so far, with the SRT and buybacks still to come ([Yahoo Finance](https://ca.finance.yahoo.com/news/scotiabank-beats-credit-loss-expectations-160400623.html)).
+- International needs "several solid quarters" to earn a higher valuation; EPS only matched consensus ([Yahoo Finance](https://ca.finance.yahoo.com/news/scotiabank-beats-credit-loss-expectations-160400623.html); [Investment Executive](https://www.investmentexecutive.com/news/industry/scotiabank-reports-2-78b-q4-net-income-up-from-2-21b-a-year-ago/)).
+- Valuation sits well above its five-year median while rate hikes and trade risk loom ([StockTrades](https://www.stocktrades.ca/canadian-bank-earnings-preview-q4-2026/)).
 
 ## Questions to dig into
-- How much of Q4 EPS is capital markets versus Canadian Banking margin?
-- What is the 2027 outlook for International, and are more disposals planned?
-- What is the CET1 path after buybacks and the new SRT?
-- How large is the Chile write-down relative to consensus?
+- Why did International fall about C$120M sequentially: FX, capital markets, or underlying?
+- What CET1 range does management target after buybacks and the SRT?
+- Was the Chile deferred-tax item booked in Q4 (not confirmed in sections read)?
+- What are FY2027 targets and the dividend plan (unread portions of the 6-K)?
 
-*Research summary, not investment advice. Analyst data is from aggregators and may be stale; the median target was not found. Market cap is a third-party aggregate.*
+*Research summary, not investment advice. Analyst data is from aggregators and may be stale; the 6-K was read only in part (first 100,000 characters). Market cap is a third-party aggregate.*
