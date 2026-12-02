@@ -48,3 +48,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-01,PHR,none,EARN_PRE,deferred_cap,Beyond 10-new-baseline cap; mkt cap ~$0.76B likely below $1B universe floor
 2026-12-01,VOL-screen,none,VOL,unverified,No price-history source to compute 2-sigma; not tested
 2026-12-01,RBRK,none,EARN_POST,skipped,Reported Nov 30 AMC; already baselined Nov 30
+2026-12-01,GLNCY,baseline,MANUAL_REQUEST,ok,Glencore (LSE GLEN; US ADR GLNCY) manual request; investor update 2026-12-07 upcoming

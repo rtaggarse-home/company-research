@@ -1,0 +1,13 @@
+{
+  "ticker": "GLNCY",
+  "name": "Glencore plc",
+  "industry": "diversified-mining-and-commodity-trading",
+  "primary_listing": "LSE: GLEN",
+  "other_listings": ["ASX: GLC (CDIs, from 2026-10-14)", "JSE: GLN", "OTC ADR: GLNCY (unsponsored)", "OTC ordinary: GLCNF"],
+  "domicile": "Jersey (HQ Baar, Switzerland)",
+  "first_analyzed": "2026-12-01",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {"date": "2026-12-01", "type": "baseline", "triggers": ["MANUAL_REQUEST"], "version_file": "versions/2026-12-01.md", "notes": "Manual request; not a US company so outside the automatic screen. 2-sigma not computed; VOL likely fired 2026-11-18 (about -6%). last_vol_trigger_quarter left null until verified. Upcoming: investor update 2026-12-07."}
+  ]
+}
