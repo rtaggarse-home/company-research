@@ -85,3 +85,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,TD,baseline,EARN_POST,ok,Reported Dec 3; Adj EPS C$2.44 vs C$2.49 est; TSX -3.9%; cap ~US$188.3B aggregator; close unverified
 2026-12-03,CM,baseline,EARN_POST,ok,Reported Dec 3; Adj EPS C$2.58 vs C$2.52 est; div +19%; TSX +3.7%; cap ~US$93.8B aggregator; close unverified
 2026-12-03,VEEV,update,EARN_POST,ok,"Reported Dec 3; Q3 beat, FY27 raised; AH about -5 to -8% (secondary); cap $44.07B; close unverified"
+2026-12-03,KR,update,EARN_POST,ok,Reported Dec 3; Adj EPS $1.23 vs $1.16; ID sales light; +1.6% intraday; cap $39.53B; close unverified
