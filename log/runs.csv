@@ -91,3 +91,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,IOT,update,EARN_POST,ok,"Reported Dec 3; Q3 rev +30%, FY27 raised; AH direction unsettled; cap $24.16B; close unverified"
 2026-12-03,DOCU,update,EARN_POST,ok,"Reported Dec 3; Beat and raise; -5.4% before print, AH ~+3%; cap $15.16B; close unverified"
 2026-12-03,BF.B,baseline,EARN_POST,ok,"Reported Dec 3; Q2 EPS beat, sales miss, outlook reaffirmed; ~-2% intraday; cap $13.48B; close unverified"
+2026-12-03,GWRE,update,EARN_POST,ok,Reported Dec 3; Q1 beat; Q2 guide below consensus; AH ~-12 to -15%; cap $12.54B; close unverified
