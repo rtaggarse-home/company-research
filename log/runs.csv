@@ -97,3 +97,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,S,baseline,EARN_POST,ok,"Reported Dec 3; Q3 beat/raise, $300M buyback; AH ~+12 to +14% (secondary); cap ~$8.92B; close unverified"
 2026-12-03,VSXY,baseline,EARN_POST,ok,"Reported Dec 3; Sales +11%, FY guide raised; -23%+ intraday; cap $7.71B may predate drop; ticker was VSCO; close unverified"
 2026-12-03,TTAN,baseline,EARN_POST,ok,"Reported Dec 3; Q3 rev +19%, FY27 raised; ~-4% AH; cap ~$7.55B; close unverified"
+2026-12-03,SAIC,baseline,EARN_POST,ok,"Reported Dec 3; Q3 beat, FY27 EPS guide raised; ~+14% intraday; cap ~$6.29B may predate rally; close unverified"
