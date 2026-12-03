@@ -94,3 +94,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,GWRE,update,EARN_POST,ok,Reported Dec 3; Q1 beat; Q2 guide below consensus; AH ~-12 to -15%; cap $12.54B; close unverified
 2026-12-03,HRL,update,EARN_POST,ok,Reported Dec 3; Q4 adj EPS $0.34 vs $0.37; FY27 guide below; ~-14% intraday; cap $12.15B; close unverified
 2026-12-03,COO,update,EARN_POST,ok,Reported Dec 3; Q4 EPS about in line; Q1 FY27 guide below consensus; cap $11.32B; close unverified
+2026-12-03,S,baseline,EARN_POST,ok,"Reported Dec 3; Q3 beat/raise, $300M buyback; AH ~+12 to +14% (secondary); cap ~$8.92B; close unverified"

@@ -1,0 +1,17 @@
+{
+  "ticker": "S",
+  "name": "SentinelOne",
+  "industry": "endpoint-security-operations-software",
+  "first_analyzed": "2026-12-03",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {
+      "date": "2026-12-03",
+      "type": "baseline",
+      "triggers": [
+        "EARN_POST"
+      ],
+      "version_file": "versions/2026-12-03.md"
+    }
+  ]
+}
