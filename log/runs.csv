@@ -99,3 +99,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,TTAN,baseline,EARN_POST,ok,"Reported Dec 3; Q3 rev +19%, FY27 raised; ~-4% AH; cap ~$7.55B; close unverified"
 2026-12-03,SAIC,baseline,EARN_POST,ok,"Reported Dec 3; Q3 beat, FY27 EPS guide raised; ~+14% intraday; cap ~$6.29B may predate rally; close unverified"
 2026-12-03,PATH,baseline,EARN_POST,ok,Reported Dec 3; Q3 beat; Q4 guide below consensus; ~-9% AH; cap ~$6.2B; close unverified
+2026-12-03,AGX,baseline,EARN_POST,ok,"Reported Dec 3; Rev +64%, EPS beat; ~+9.5% AH unverified; cap $4.49B; close unverified"
