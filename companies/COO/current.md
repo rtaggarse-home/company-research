@@ -1,65 +1,86 @@
-# CooperCompanies (COO) — BASELINE 2026-12-02
+# CooperCompanies (COO) — UPDATE 2026-12-03
 
-**Triggers:** `EARN_PRE` · **Market cap:** about $11.3B, computed as $59.45 (quote timestamped Dec 2, [Motley Fool](https://www.fool.com/investing/2026/09/10/why-is-coopercompanies-stock-down-15-today/)) times 190.16M shares ([StockAnalysis](https://stockanalysis.com/stocks/coo/)); not a verified close · **Industry:** [contact-lenses-and-womens-health-devices](../../../industries/contact-lenses-and-womens-health-devices/five-forces.md)
-**Previous version:** none (baseline)
+**Triggers:** `EARN_POST` · **Market cap:** $11.32B ([Seeking Alpha earnings calendar](https://seekingalpha.com/earnings/earnings-calendar/2026-12-03); no as-of time, not a verified close) · **Industry:** [contact-lenses-and-womens-health-devices](../../industries/contact-lenses-and-womens-health-devices/five-forces.md)
+**Previous version:** 2026-12-02
 
-*Trigger source: Q4 and full-year FY2026 results due Thu Dec 3, 2026 at 4:15 p.m. ET with a 5:00 p.m. call ([BiopharmaWatch notice](https://www.biopharmawatch.com/news/COO/coopercompanies-release-date-fourth-quarter-full-year-2026)); not confirmed at Cooper IR, which I could not load.*
+*Trigger source: Q4 and full-year FY2026 results released Thu Dec 3, 2026 after the close, with a 5:00 p.m. ET call ([earnings release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm)).*
+
+## What changed since 2026-12-02
+- **Q4 about in line:** non-GAAP EPS $1.08 and revenue $1.075B ([Tickeron](https://tickeron.com/blogs/the-cooper-companies-coo-reports-fiscal-q4-earnings-in-line-results-with-cautious-guidance-53400/); another consensus put EPS at $1.07 per [Finexus](https://api.finexus.net/api/news/earnings/132617/html)). EPS was within the $1.05-1.09 guide.
+- **Q1 FY27 guide below consensus** (revenue about $1.06B expected, [GuruFocus](https://www.gurufocus.com/news/9238740/cooper-companies-coo-sees-weak-q1-revenue-raises-free-cash-flow-goal)).
+- **No full-year FY27 guidance** in the release ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/03/3415277/2200/en/coopercompanies-announces-fourth-quarter-and-full-year-2026-results.html)).
+- **FY27-29 free cash flow objective about $2.5B** (release).
+- CEO search continues.
 
 ## Snapshot
-Cooper has two units: CooperVision (soft contact lenses, $717.0M in Q3) and CooperSurgical (fertility and women's health devices, $349.2M in Q3) ([Q3 summary](https://finviz.com/news/390474/coopercompanies-announces-third-quarter-2026-results)). It had over 15,000 employees at Oct 31, 2025 and competes with J&J Vision Care, Alcon and Bausch + Lomb in lenses ([10-K](https://www.sec.gov/Archives/edgar/data/711404/000162828025055615/coo-20251031.htm)). Fiscal 2026 guidance is $4.229-4.252B revenue and $4.51-4.55 non-GAAP EPS (Q3 summary).
+Cooper has two units: CooperVision (soft contact lenses; $2.84B FY26 revenue) and CooperSurgical (fertility and women's health devices; $1.41B). Total FY26 revenue was $4.246B, up 4% reported and 3% organic ([release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm)). CooperVision competes with J&J Vision Care, Alcon and Bausch + Lomb ([10-K](https://www.sec.gov/Archives/edgar/data/711404/000162828025055615/coo-20251031.htm)).
 
 ## Industry: Five Forces
 | Force | Rating | Evidence |
 |---|---|---|
 | Supplier power | Low-Medium | Mostly multi-sourced, with some sole-supplier inputs ([10-K](https://www.sec.gov/Archives/edgar/data/711404/000162828025055615/coo-20251031.htm)) |
-| Threat of new entrants | Low | Four major lens makers; regulated, scaled products ([10-K](https://www.sec.gov/Archives/edgar/data/711404/000162828025055615/coo-20251031.htm)) |
+| Threat of new entrants | Low | Four major lens makers; regulated, scaled products (10-K) |
 | Buyer power | Medium | No 10% customer, but channel inventory swings hit sales ([Benzinga](https://www.benzinga.com/markets/earnings/26/09/61721367)) |
 | Threat of substitutes | Medium | Glasses and surgery compete "to a lesser extent" (10-K) |
 | Rivalry | Medium-High | Few large rivals, low growth, higher commercial spend ([call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)) |
 
-**Verdict:** structurally profitable oligopoly with recurring demand, but slow growth and channel volatility limit upside. Detail: [industry file](../../../industries/contact-lenses-and-womens-health-devices/five-forces.md).
+**Verdict:** structurally profitable oligopoly with recurring demand, but slow growth and channel volatility limit upside. Detail: [industry file](../../industries/contact-lenses-and-womens-health-devices/five-forces.md).
 
 ## Executive strategy
-On Sep 9 the board ended its strategic review without a deal and kept CooperSurgical, saying offers did not reflect its intrinsic value; priorities are profitable organic growth, capital discipline and buybacks, with about 5,000 more US CooperVision customer locations to be covered by new reps around early-to-mid fiscal Q2 2027 ([call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)). The buyback authorization rose to $3B (about $1.5B left) after $339.1M was repurchased in Q3 at an average $69.16 ([Q3 summary](https://finviz.com/news/390474/coopercompanies-announces-third-quarter-2026-results)). Jana Partners then urged the board on Sep 18 to replace the CEO, split or sell assets and engage buyers for CooperVision ([MedTech Dive](https://www.medtechdive.com/news/cooper-companies-ceo-steps-down-after-activist-investor-pressure/873142/)). On Oct 27 CEO Al White stepped down and director Walt Rosebrough became Executive Chair, with a CEO search under way ([Cooper 8-K](https://www.sec.gov/Archives/edgar/data/0000711404/000119312526434317/d141889dex991.htm)). The shift from keeping the portfolio intact to board and leadership change suggests the stated strategy is now under revision; no asset-sale outcome has been reported.
+On Sep 9 the board ended its strategic review without a deal and kept CooperSurgical; priorities were profitable organic growth, capital discipline, buybacks and more US CooperVision sales coverage ([Q3 call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)). Jana Partners then pushed for a CEO change and asset sales, and on Oct 27 CEO Al White stepped down, with director Walt Rosebrough becoming Executive Chair ([MedTech Dive](https://www.medtechdive.com/news/cooper-companies-ceo-steps-down-after-activist-investor-pressure/873142/); [8-K](https://www.sec.gov/Archives/edgar/data/0000711404/000119312526434317/d141889dex991.htm)).
+
+Today Rosebrough said "Our number one priority as a Board is to bring on the right CEO," and cited commercial excellence, operational efficiency and faster product innovation ([release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm)). The release reports no new portfolio decision. Strategic review and CEO transition costs were $8.6M in Q4 and $12.9M for FY26 ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/03/3415277/2200/en/coopercompanies-announces-fourth-quarter-and-full-year-2026-results.html)). Buybacks match the capital priority: $165.9M in Q4 at a $56.38 average and $610.5M in FY26, with about $1.4B authorized remaining (release).
 
 ## Recent developments (last ~90 days)
-- Sep 9 — Q3: revenue $1.066B (+1%) versus a $1.098B consensus; non-GAAP EPS $1.15 versus $1.12; CooperVision flat on US channel destocking; GAAP EPS $2.24 included a $307.2M UK tax benefit ([Benzinga](https://www.benzinga.com/markets/earnings/26/09/61721367); [Q3 summary](https://finviz.com/news/390474/coopercompanies-announces-third-quarter-2026-results)).
-- Sep 9 — Q4 guide: revenue $1.057-1.080B (0%-2% organic), EPS $1.05-1.09, versus $1.19 expected; CooperVision $692-706M, CooperSurgical $364-374M; FCF about $170M excluding about $272M of litigation payments; margins pressured by commercial investment, FX and lower tariff refunds ([call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)).
-- Sep 10 — Piper Sandler and Baird downgraded to Neutral (targets $59 and $61); William Blair also downgraded ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/cooper-stock-heads-for-52-week-low-after-q3-miss-multiple-downgrades-analyst-sees-limited-near-term-appeal/cZta7hWRJCF); [StockAnalysis](https://stockanalysis.com/stocks/coo/)).
-- Sep 18 — Jana Partners letter (above); Barclays later initiated at Equal Weight, $60 ([StockAnalysis](https://stockanalysis.com/stocks/coo/)).
-- Oct 27 — Leadership transition; FY26 guidance reaffirmed; Shlomi Nachman (ex-J&J) joins the board Dec 8 and three directors will not stand in 2027 ([Cooper 8-K](https://www.sec.gov/Archives/edgar/data/0000711404/000119312526434317/d141889dex991.htm)).
-- Q3 CooperSurgical fertility grew 5% to $141M; Americas CooperVision would have grown about 5% without destocking ([call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)).
+- **Dec 3 — Q4** ([release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm)):
+  - Revenue $1.075B, +1% reported, +2% organic.
+  - CooperVision $704.7M, -1% reported, flat organic. CooperSurgical $369.9M, +4% reported, +5% organic.
+  - GAAP EPS $0.58 (+37%); non-GAAP EPS $1.08 (-6%).
+  - Non-GAAP operating margin 24% versus 27%; gross margin 67% non-GAAP.
+  - Free cash flow $181.4M (+21%).
+- **CooperVision detail** ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/03/3415277/2200/en/coopercompanies-announces-fourth-quarter-and-full-year-2026-results.html)): toric and multifocal +3%; sphere and other -3% organic. Americas flat; EMEA +5% organic; Asia Pacific -9% organic.
+- **FY26** ([release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm)): non-GAAP EPS $4.54 (+10%); GAAP EPS $3.08; free cash flow $709.5M (+64%), excluding $265.8M of litigation settlement payments from operating cash flow.
+- **Balance sheet, Oct 31** (release): cash $118.3M; short-term debt $601.4M (from $47.8M); long-term debt $2.16B.
+- **Guidance** (release): Q1 FY27 revenue $1.027-1.037B (3%-4% organic), CooperVision $696-703M, CooperSurgical $331-334M; non-GAAP EPS $1.00-1.04. Cumulative FY27-29 free cash flow objective about $2.5B.
+- Oct 27 — Leadership transition; director changes include Shlomi Nachman (ex-J&J) joining Dec 8 ([8-K](https://www.sec.gov/Archives/edgar/data/0000711404/000119312526434317/d141889dex991.htm)).
+- Sep 9 — Q3 revenue $1.066B missed the $1.098B consensus and the Q4 EPS guide fell short of the $1.19 expected; CooperVision was flat on US channel destocking ([Benzinga](https://www.benzinga.com/markets/earnings/26/09/61721367)). Management then cited mid-single-digit US consumption growth and said Americas CooperVision would have grown about 5% without destocking ([call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)).
+- Sep 18 — Jana Partners urged leadership change and asset sales ([MedTech Dive](https://www.medtechdive.com/news/cooper-companies-ceo-steps-down-after-activist-investor-pressure/873142/)).
 
 ## Stock-price move
-COO fell about 14% on Sep 10 to about $54.50, after a roughly 16% after-hours drop, on the weak Q4 guide, the revenue miss and the decision not to sell CooperSurgical, which investors had priced in ([Benzinga](https://www.benzinga.com/markets/earnings/26/09/61721367); [Motley Fool](https://www.fool.com/investing/2026/09/10/why-is-coopercompanies-stock-down-15-today/)). It was $59.68 intraday on Oct 27 (the day of the CEO news) within a 52-week range of $51.01-$89.83 ([StockAnalysis](https://stockanalysis.com/stocks/coo/)), and a quote of $59.45 was timestamped Dec 2 (Motley Fool). I did not verify the moves around Oct 27 or the Sep 18 activist letter. Earnings are due after the close on Thursday Dec 3; I found no Q4 consensus or options-implied move.
+**Dec 3:** results came after the closing bell. A quote of $57.75, down $1.79 (-3.0%), was shown as of 4:59 p.m. ET ([Tickeron](https://tickeron.com/blogs/the-cooper-companies-coo-reports-fiscal-q4-earnings-in-line-results-with-cautious-guidance-53400/)). Finexus cites a 4.2% regular-session drop to $57.03 and an after-hours dip of about 0.9% to $57.25 ([Finexus](https://api.finexus.net/api/news/earnings/132617/html)). These do not fully agree, and neither the close nor the settled after-hours reaction is verified. Tickeron calls the after-hours move modest and notes a roughly 7% fall in the week before results; GuruFocus puts the year-to-date decline at 29.5% ([GuruFocus](https://www.gurufocus.com/news/9238740/cooper-companies-coo-sees-weak-q1-revenue-raises-free-cash-flow-goal)). I found no clear cause for the pre-report slide.
+
+**Earlier:** COO fell about 14% on Sep 10 on the weak Q4 guide, revenue miss and the decision to keep CooperSurgical ([Motley Fool](https://www.fool.com/investing/2026/09/10/why-is-coopercompanies-stock-down-15-today/)).
 
 ## Prevailing narrative
-**Framing: a franchise lens business hit by destocking, with an activist-driven governance reset and portfolio-breakup optionality.** As of Oct 15, S&P data show 17 analysts: 3 Strong Buy, 2 Buy, 12 Hold, none Sell, with targets of $58-$75, a $65 median and $65.80 average ([StockAnalysis](https://stockanalysis.com/stocks/coo/forecast/)). Post-Q3 targets included Mizuho $75, Needham $73, Stifel $70, UBS $66, Wells Fargo $61, Citi $60 and JPMorgan $58 (StockAnalysis).
+**Framing: a lens franchise with slowing growth, a leadership vacancy and activist-driven breakup optionality.** The first read of Q4 was "in line, cautious outlook" ([Tickeron](https://tickeron.com/blogs/the-cooper-companies-coo-reports-fiscal-q4-earnings-in-line-results-with-cautious-guidance-53400/)). Pre-print S&P data (Oct 15) showed 3 Strong Buy, 2 Buy, 12 Hold, no Sell; targets $58-$75, median $65, average $65.80 ([StockAnalysis](https://stockanalysis.com/stocks/coo/forecast/)). I found no verified post-print changes, and the call's content was not retrieved.
+
+Post-Q3 targets cited then included Mizuho $75, Needham $73, Stifel $70, UBS $66, Wells Fargo $61, Citi $60 and JPMorgan $58 ([StockAnalysis](https://stockanalysis.com/stocks/coo/forecast/)).
+
 **Drivers watched:**
-1. Size and duration of US channel destocking, and whether fiscal 2027 sees a rebound.
-2. Underlying US consumption (mid-single-digit growth cited by management).
-3. CEO appointment and any renewed asset-sale or CooperVision sale talk.
-4. Margins from commercial investment, FX and tariff refunds.
-5. CooperSurgical fertility growth and the roughly $272M of litigation payments.
-6. Buyback pace under the $1.5B remaining.
+1. Whether CooperVision returns to 3%-4% organic growth in Q1 after a flat Q4.
+2. US destocking and Asia Pacific weakness.
+3. CEO appointment.
+4. Any renewed asset-sale discussion.
+5. Operating margin after a 3-point Q4 decline.
+6. Free cash flow, debt maturing within a year and buyback pace.
 
 ## Bull/Bear pitches
-**Bull case: temporary destocking, solid underlying demand and a catalyst-rich setup.**
-- Management says US consumption is growing mid-single digits and Americas CooperVision would have grown about 5% without destocking ([call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)).
-- Non-GAAP operating margin was 26% (+30 bps), FCF rose 66% and a $3B buyback authorization is in place ([Q3 summary](https://finviz.com/news/390474/coopercompanies-announces-third-quarter-2026-results)).
-- New leadership under an experienced executive chair, a CEO search and a refreshed board address the activist's governance asks ([Cooper 8-K](https://www.sec.gov/Archives/edgar/data/0000711404/000119312526434317/d141889dex991.htm)).
-- CooperSurgical fertility is gaining share (+5%), and Cooper's long-term FCF objective is above $2.2B for FY26-28 ([Q3 summary](https://finviz.com/news/390474/coopercompanies-announces-third-quarter-2026-results)).
+**Bull case: growth recovery and strong cash generation.**
+- The Q1 guide implies 3%-4% organic growth in both units, faster than Q4 ([release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm)).
+- FY26 free cash flow rose 64% and the three-year objective is about $2.5B (release).
+- About $1.4B of buyback authorization remains (release), and management has argued underlying US lens demand is healthier than reported sales ([call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)).
+- CooperSurgical grew 5% organically, and new leadership and board members are arriving ([release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm); [8-K](https://www.sec.gov/Archives/edgar/data/0000711404/000119312526434317/d141889dex991.htm)).
 
-**Bear case: slowing growth, a missed Q4 bar and unresolved strategy.**
-- Q3 revenue missed and Q4 EPS guidance came in about 10% below the $1.19 consensus, with destocking continuing ([Benzinga](https://www.benzinga.com/markets/earnings/26/09/61721367)).
-- Margins face pressure from higher commercial investment, FX and fading tariff refunds, and about $272M of litigation payments reduce FCF ([call highlights](https://www.nasdaq.com/articles/cooper-companies-q3-earnings-call-highlights)).
-- Leadership turnover within weeks of the strategic-review decision suggests the review did not settle the portfolio question; no permanent CEO is named ([MedTech Dive](https://www.medtechdive.com/news/cooper-companies-ceo-steps-down-after-activist-investor-pressure/873142/)).
-- Consensus is mostly Hold and several downgrades followed Q3 (Stocktwits; StockAnalysis).
+**Bear case: stalled lens growth and unresolved direction.**
+- CooperVision was flat organically, with Asia Pacific down 9% ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/03/3415277/2200/en/coopercompanies-announces-fourth-quarter-and-full-year-2026-results.html)).
+- Non-GAAP EPS fell 6% and operating margin fell to 24% from 27% ([release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm)).
+- Q1 guidance fell below consensus ([Tickeron](https://tickeron.com/blogs/the-cooper-companies-coo-reports-fiscal-q4-earnings-in-line-results-with-cautious-guidance-53400/)).
+- No permanent CEO or full-year outlook, while short-term debt is large relative to cash ([release](https://www.sec.gov/Archives/edgar/data/0000711404/000162828026077124/cooperq42026pressrelease.htm)).
 
 ## Questions to dig into
-- How long does US destocking last, and what is the fiscal 2027 guide?
-- Does the new chair revisit CooperVision or CooperSurgical sales?
-- What explains the litigation payments and their timing?
-- Does Q4 guidance imply an exit-rate rebound?
+- Why was no full-year FY27 guide in the release, and did the call give one?
+- Is US destocking finished?
+- How will the $601M of short-term debt be refinanced?
+- What is the CEO search timeline, and is a sale of either unit back on the table?
 
-*Research summary, not investment advice. Market cap is computed from a quote of unverified timing. The earnings date was not confirmed at Cooper IR. Several sources are secondary aggregators.*
+*Research summary, not investment advice. Price reaction and consensus figures come from secondary, partly automated sources.*
