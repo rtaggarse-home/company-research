@@ -101,3 +101,25 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,PATH,baseline,EARN_POST,ok,Reported Dec 3; Q3 beat; Q4 guide below consensus; ~-9% AH; cap ~$6.2B; close unverified
 2026-12-03,AGX,baseline,EARN_POST,ok,"Reported Dec 3; Rev +64%, EPS beat; ~+9.5% AH unverified; cap $4.49B; close unverified"
 2026-12-03,DOOO,baseline,EARN_POST,ok,"Reported Dec 3; Q3 beat, FY guide up; ~-3 to -5% intraday; cap US$4.40B Nov 27 (10th slot: close call vs PVH ~$4.35B); close unverified"
+2026-12-03,PVH,none,EARN_POST,deferred_cap,"Beyond 10-new cap; Reported Dec 3 BMO; cap ~$4.35B (Seeking Alpha, no as-of time)"
+2026-12-03,IDT,none,EARN_POST,deferred_cap,Beyond 10-new cap; Reported Dec 3 AMC; cap ~$1.85B
+2026-12-03,WLTH,none,EARN_POST,deferred_cap,Beyond 10-new cap; Reported Dec 3 AMC; cap ~$1.62B
+2026-12-03,PD,none,EARN_POST,deferred_cap,Beyond 10-new cap; Reported Dec 3 AMC; cap ~$1.16B
+2026-12-03,REX,none,EARN_POST,deferred_cap,Beyond 10-new cap; Reported Dec 3; cap ~$1.16B
+2026-12-03,CRM,none,EARN_POST,skipped,Reported Dec 2; already updated Dec 2 for this release
+2026-12-03,SNOW,none,EARN_POST,skipped,Reported Dec 2; already updated Dec 2 for this release
+2026-12-03,NTSK,none,EARN_POST,skipped,Reported Dec 2; already updated Dec 2 for this release
+2026-12-03,FIVE,none,EARN_POST,skipped,Reported Dec 2; already updated Dec 2 for this release
+2026-12-03,BMO,none,EARN_POST,skipped,Reported Dec 2; already updated Dec 2 for this release
+2026-12-03,BNS,none,EARN_POST,skipped,Reported Dec 2; already updated Dec 2 for this release
+2026-12-03,M,none,EARN_POST,skipped,Reported Dec 2; already updated Dec 2 for this release
+2026-12-03,DCI,none,EARN_POST,skipped,Reported Dec 2; already updated Dec 2 for this release
+2026-12-03,DSGX,none,EARN_POST,skipped,Reported Dec 2; deferred_cap logged Dec 2 for this release; not treated as a new trigger
+2026-12-03,SIG,none,EARN_POST,skipped,Reported Dec 2; deferred_cap logged Dec 2 for this release; not treated as a new trigger
+2026-12-03,AEO,none,EARN_POST,skipped,Reported Dec 2; deferred_cap logged Dec 2 for this release; not treated as a new trigger
+2026-12-03,AI,none,EARN_POST,skipped,Reported Dec 2; deferred_cap logged Dec 2 for this release; not treated as a new trigger
+2026-12-03,AEG,none,EARN_POST,unverified,Aggregator listed Dec 3 report; no company release found
+2026-12-03,AAPG,none,EARN_POST,unverified,Aggregator listed Dec 3 report; no company release found
+2026-12-03,HUBG,none,EARN_POST,unverified,Aggregator listed Dec 3 report; no company release found
+2026-12-03,EARN_PRE-screen,none,EARN_PRE,not_candidate,No US-listed >=$1B company confirmed for Fri Dec 4 (aggregator-based; WWB listing unconfirmed)
+2026-12-03,VOL-screen,none,VOL,unverified,No price-history source to compute 2-sigma; not tested
