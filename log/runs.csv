@@ -88,3 +88,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,KR,update,EARN_POST,ok,Reported Dec 3; Adj EPS $1.23 vs $1.16; ID sales light; +1.6% intraday; cap $39.53B; close unverified
 2026-12-03,DG,update,EARN_POST,ok,Reported Dec 3; EPS $1.49 vs $1.41; FY floor raised; close mixed/unverified; cap $29.41B; close unverified
 2026-12-03,ULTA,update,EARN_POST,ok,"Reported Dec 3; Comps +5.8%, FY26 raised; AH flat to +2%; cap $27.76B; close unverified"
+2026-12-03,IOT,update,EARN_POST,ok,"Reported Dec 3; Q3 rev +30%, FY27 raised; AH direction unsettled; cap $24.16B; close unverified"
