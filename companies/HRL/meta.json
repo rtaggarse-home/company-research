@@ -5,6 +5,21 @@
   "first_analyzed": "2026-12-02",
   "last_vol_trigger_quarter": null,
   "runs": [
-    {"date": "2026-12-02", "type": "baseline", "triggers": ["EARN_PRE"], "version_file": "versions/2026-12-02.md"}
+    {
+      "date": "2026-12-02",
+      "type": "baseline",
+      "triggers": [
+        "EARN_PRE"
+      ],
+      "version_file": "versions/2026-12-02.md"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "update",
+      "triggers": [
+        "EARN_POST"
+      ],
+      "version_file": "versions/2026-12-03.md"
+    }
   ]
 }

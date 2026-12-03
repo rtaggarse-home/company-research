@@ -1,68 +1,91 @@
-# Hormel Foods (HRL) — BASELINE 2026-12-02
+# Hormel Foods (HRL) — UPDATE 2026-12-03
 
-**Triggers:** `EARN_PRE` · **Market cap:** $12.22B at a $22.07 Dec 2 snapshot ([Tickeron](https://tickeron.com/blogs/hormel-foods-hrl-portfolio-reset-sharpens-focus-on-value-added-proteins-25773/)); $12.16B at the Nov 13 close ([StockAnalysis](https://stockanalysis.com/stocks/hrl/)). Both secondary; slightly above the $10.5–12B range I was given · **Industry:** [packaged-meat-and-protein-foods](../../industries/packaged-meat-and-protein-foods/five-forces.md)
-**Previous version:** none (baseline)
+**Triggers:** `EARN_POST` · **Market cap:** $12.15B ([Seeking Alpha earnings calendar](https://seekingalpha.com/earnings/earnings-calendar/2026-12-03); no as-of time, not a verified close, and it may predate the day's drop) · **Industry:** [packaged-meat-and-protein-foods](../../industries/packaged-meat-and-protein-foods/five-forces.md)
+**Previous version:** 2026-12-02
 
-*Trigger source and date check: Hormel's own release (dated Nov 4) says Q4 FY2026 results come before the market opens on **Thursday, Dec 3, 2026**, with a call at 8 a.m. CT / 9 a.m. ET ([Hormel newsroom](https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-corporation-announces-fourth-quarter-earnings-call/)). The Dec 2 idea is not supported; third-party calendars also say Dec 3 ([StockAnalysis](https://stockanalysis.com/stocks/hrl/)). So earnings are due the next trading day.*
+*Trigger source: fiscal Q4 and FY2026 results (year ended Oct 25) released Thu Dec 3, 2026 before the open ([8-K](https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrl-20261203.htm); [release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)).*
+
+## What changed since 2026-12-02
+- **Q4 miss:** adjusted EPS $0.34 versus $0.37 consensus; sales $3.10B versus $3.14B ([call page](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796)).
+- **FY26 adjusted EPS $1.44**, below the $1.45-1.51 guide ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html); [Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm)).
+- **FY27 adjusted EPS guide $1.32-1.42** versus $1.54 LSEG consensus ([Reuters via KELO](https://kelo.com/2026/12/03/hormel-foods-warns-of-retail-segment-pressure-and-fuel-hit-in-2027-shares-tumble/)).
+- **Stock fell about 14%-15% intraday** to its lowest since March 2013 (same source).
+- Dividend raised 1% ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)).
 
 ## Snapshot
-Hormel sells branded and value-added protein and snack foods (SPAM, Planters, Jennie-O, Applegate, Skippy, Hormel Black Label and pepperoni) through Retail, Foodservice and International segments ([FY25 10-K summary](https://www.stocktitan.net/sec-filings/HRL/10-k-hormel-foods-corp-de-files-annual-report-106fda1962a4.html)). FY26 guidance is net sales of $12.1–12.2B and adjusted EPS of $1.45–1.51 ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm)). It is mid-reset: a new CEO, portfolio exits and a large chicken acquisition.
+Hormel sells branded and value-added protein and snack foods (SPAM, Planters, Jennie-O, Applegate, Skippy, Black Label) through Retail, Foodservice and International segments ([FY25 10-K summary](https://www.stocktitan.net/sec-filings/HRL/10-k-hormel-foods-corp-de-files-annual-report-106fda1962a4.html)). FY26 net sales were $12.1B ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)).
 
 ## Industry: Five Forces
 | Force | Rating | Evidence |
 |---|---|---|
-| Supplier power | Medium | Pork, turkey, beef and nut costs swing; beef remains a headwind ([call summary](https://ca.investing.com/news/company-news/hormel-foods-corp-hrl-q3-2026-earnings-call-highlights-eps-growth-and-raised-guidance-amid--4820390)) |
+| Supplier power | Medium | Pork and other input costs swing; management does not expect current low pork prices to last ([call](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796)) |
 | Threat of new entrants | Low | Brands, plants and retailer relationships ([10-K summary](https://www.stocktitan.net/sec-filings/HRL/10-k-hormel-foods-corp-de-files-annual-report-106fda1962a4.html)) |
-| Buyer power | High | Walmart 15.6% and top five about 38% of FY25 sales (same source) |
-| Threat of substitutes | High | Beef, chicken, fish, nuts and plant proteins (same source) |
-| Rivalry | High | Retail volume -9% in Q3 while Foodservice grew ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm)) |
+| Buyer power | High | Walmart 15.6% of FY25 sales (10-K summary); retailers are resisting price increases ([Reuters](https://kelo.com/2026/12/03/hormel-foods-warns-of-retail-segment-pressure-and-fuel-hit-in-2027-shares-tumble/)) |
+| Threat of substitutes | High | Shoppers are switching to cheaper options (Reuters) |
+| Rivalry | High | Retail volume -8% in Q4 ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)) |
 
 **Verdict:** moderate structural profitability; value-added brands help, but input costs, retailer leverage and substitutes cap it. Detail: [industry file](../../industries/packaged-meat-and-protein-foods/five-forces.md).
 
 ## Executive strategy
-John Ghingo (President since July 2025, formerly Applegate and Retail leader) became CEO on Oct 26, succeeding interim CEO Jeff Ettinger, who stays on the board ([TradingView](https://www.tradingview.com/news/tradingview:e328739acf7b4:0-hormel-foods-appoints-john-f-ghingo-as-president-and-ceo-jeffrey-m-ettinger-to-conclude-interim-role/); [TipRanks](https://www.tipranks.com/news/company-announcements/hormel-foods-names-john-ghingo-president-and-ceo)). Management describes "portfolio shaping" away from volatile commodity businesses toward value-added proteins: exits of whole-bird turkey, private-label snack nuts and contract manufacturing, and sales of Justin's and the Brazil business. Priority brands are Planters, Jennie-O, Applegate and Hormel Entrees ([Q3 call summary](https://ca.investing.com/news/company-news/hormel-foods-corp-hrl-q3-2026-earnings-call-highlights-eps-growth-and-raised-guidance-amid--4820390)).
-- **Capital:** the dividend is a stated priority (392nd consecutive quarterly payout) and management is open to M&A the balance sheet supports (same source). Cash was $840M at Q3.
-- **Fit:** the $1.055B Brakebush purchase (value-added chicken, foodservice) matches the value-added and foodservice emphasis, though it adds debt (see below). Long-term targets cited by one secondary source are 2–3% organic sales growth and 5–7% operating-profit growth ([Tickeron](https://tickeron.com/blogs/hormel-foods-hrl-portfolio-reset-sharpens-focus-on-value-added-proteins-25773/)); I did not find them in a primary document.
+CEO John Ghingo, in the role since Oct 26 ([TipRanks](https://www.tipranks.com/news/company-announcements/hormel-foods-names-john-ghingo-president-and-ceo)), called FY26 "an important foundation-setting year" ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)). He also acknowledged: "We did not deliver everything we set out to this year, especially in the fourth quarter" ([Reuters](https://kelo.com/2026/12/03/hormel-foods-warns-of-retail-segment-pressure-and-fuel-hit-in-2027-shares-tumble/)).
+
+The stated shift toward value-added proteins continues. Before this report, management had described exits of whole-bird turkey, private-label snack nuts and contract manufacturing and sales of Justin's and the Brazil business, with Planters, Jennie-O, Applegate and Hormel Entrees as priority brands ([Q3 call summary](https://ca.investing.com/news/company-news/hormel-foods-corp-hrl-q3-2026-earnings-call-highlights-eps-growth-and-raised-guidance-amid--4820390)). A "Retail Revamp" focuses on priority brands, innovation, commercial execution and supply chain, with improvement expected "over time, not all at once"; FY27 includes a marketing step-up ([call](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796)). Organic growth is to be led by Foodservice and International ([release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000069/hrlearningsrelease2026q4.htm)). No long-term financial targets were given; management expects return on invested capital to improve over time ([call transcript](https://www.fool.com/earnings/call-transcripts/2026/12/03/hormel-hrl-q4-2026-earnings-call-transcript/)). The Brakebush purchase fits the value-added and foodservice emphasis but adds debt.
 
 ## Recent developments (last ~90 days)
-- Aug 27 — Q3: sales $2.96B (-2.4%), adjusted EPS $0.37 (vs $0.35), adjusted operating margin 9.0%; Retail volume -9%; Foodservice +2% (twelfth straight quarter of organic growth); GAAP EPS $0.11 after a $48M Indonesia impairment and a $56M Brazil divestiture loss. FY26 sales guide cut to $12.1–12.2B from $12.2–12.5B; adjusted EPS guide $1.45–1.51 ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm)).
-- Aug 27 — Q4 adjusted EPS guided to about $0.37 at the midpoint (from $0.40); organic sales expected to turn positive in Q4; pork relief expected to build into FY27 ([call summary](https://ca.investing.com/news/company-news/hormel-foods-corp-hrl-q3-2026-earnings-call-highlights-eps-growth-and-raised-guidance-amid--4820390)).
-- Sep 30 — Agreed to buy Brakebush Brothers (about $1.2B trailing sales) for about $1.055B; expected to add to adjusted EPS from FY28 ([8-K](https://www.sec.gov/Archives/edgar/data/0000048465/000110465926112101/tm2626547d1_ex99-1.htm)).
-- Oct 26 — Ghingo became CEO (above).
-- Nov 13–16 — $1.0B delayed-draw term loan (Wells Fargo agent, matures Nov 2029); $700M drawn for Brakebush, $300M reserved to refinance the 4.800% notes due Mar 2027. Brakebush closed Nov 16 ([8-K](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000065/hrl-20261113.htm); [WATTPoultry](https://www.wattagnet.com/business-markets/mergers-acquisitions/news/16541715/hormel-foods-completes-acquisition-of-brakebush-brothers)). Hormel said it will detail the deal and its FY27 outlook on the Dec 3 call.
-- Q4 setup: guidance implies adjusted EPS of $0.34–0.40 and sales of $3.14–3.24B ([Trend and Ticker](https://trendandticker.com/news/markets/staples/2026-12-02/hormel-hrl-q4-preview-implied-eps-0-34-to-0-40)). Zacks consensus is $0.38 and $3.2B ([Zacks via Yahoo, Nov 27](https://finance.yahoo.com/markets/stocks/articles/hormel-foods-q4-earnings-horizon-123000409.html)); Alphastreet cites $0.36 ([Alphastreet](https://news.alphastreet.com/hormel-foods-q4-2026-earnings-preview-december-3-street-expects-0-36-eps/amp/)).
+- **Dec 3 — Q4** ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)):
+  - Sales $3.10B (-2.6%; organic -1.5%). GAAP EPS $0.19; adjusted $0.34.
+  - Adjusted operating income $253M (+3.2%), margin 8.2%.
+  - Retail volume -8%, sales -5%, adjusted segment profit -22%.
+  - Foodservice volume and sales flat, segment profit +13%.
+  - International organic sales +13%, adjusted segment profit +7%.
+- **FY26** (release): organic sales +0.4%; adjusted operating income $1.1B (+4.1%); operating cash flow $1.1B (+32%); cash $1.0B; long-term debt incl. current maturities $2.9B.
+- **FY27 outlook** (release):
+  - Net sales $13.0-13.3B; organic 0% to +3%.
+  - Adjusted operating income -2% to +4%.
+  - Adjusted EPS $1.32-1.42 (GAAP $1.28-1.38), including about $0.09 of interest and tax headwinds.
+  - Interest $115-120M; capex $330-350M; includes a 53rd week.
+- **Call** ([transcript page](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796); [Motley Fool](https://www.fool.com/earnings/call-transcripts/2026/12/03/hormel-hrl-q4-2026-earnings-call-transcript/)):
+  - Back-half-weighted year, with Q1 pressure from consumer softness, freight and fuel, and a record foodservice comparison.
+  - Pork deflation partly offsets, but prices are expected to normalize in the second half.
+  - Brakebush is dilutive to FY27 adjusted EPS and accretive from 2028, with about $20M of cost synergies targeted for 2028.
+  - Analysts challenged the back-half retail recovery.
+- **Dividend:** up 1% to $1.18 annualized, the 61st straight year of increases ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)).
+- Aug 27 — Q3: sales $2.96B (-2.4%), adjusted EPS $0.37, Retail volume -9%; the FY26 sales guide was cut to $12.1-12.2B ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm)).
+- Nov 16 — Brakebush (about $1.2B trailing sales, about $1.055B price) closed, using $700M of term loan ([8-K](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000065/hrl-20261113.htm); [WATTPoultry](https://www.wattagnet.com/business-markets/mergers-acquisitions/news/16541715/hormel-foods-completes-acquisition-of-brakebush-brothers)).
 
 ## Stock-price move
-Earnings are due before the open on Thursday Dec 3. HRL was $22.07 (-0.59%) in a Dec 2 snapshot ([Tickeron](https://tickeron.com/blogs/hormel-foods-hrl-portfolio-reset-sharpens-focus-on-value-added-proteins-25773/)) and $22.09 at the Nov 13 close, with a 52-week range of $18.96–$26.60 and a 5.30% dividend yield ([StockAnalysis](https://stockanalysis.com/stocks/hrl/)). The stock was $20.52 around Oct 20 ([StockAnalysis](https://stockanalysis.com/stocks/hrl/forecast/)); I did not find a cause for the rise since. Recent reports moved it sharply: -10.2% on Aug 27 (sales miss and lower sales guide), +12.5% on May 28 and -1.9% on Feb 26; options priced about ±6.8% for Dec 3 as of Dec 1 ([Earnings Watcher](https://earnings-watcher.com/wiki/hrl-implied-move)). A second page quotes ±6.2%; the figure moves intraday.
+HRL fell from a $22.07 prior close by about 14% to about $19 ([call page](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796)); Reuters reported about -15% to $18.84 intraday, on pace for its worst day ever ([KELO](https://kelo.com/2026/12/03/hormel-foods-warns-of-retail-segment-pressure-and-fuel-hit-in-2027-shares-tumble/)). The close was not verified. Reported causes: the Q4 miss, below-consensus FY27 guidance, weak Retail demand, freight costs and no expected broad consumer rebound or fuel relief (Reuters). General Mills and Conagra each fell about 3% (same source). Before the print, options had implied a move of about ±6.8% ([Earnings Watcher, Dec 1](https://earnings-watcher.com/wiki/hrl-implied-move)), so the intraday drop was about twice that. For context, the shares fell 10.2% on the Aug 27 report and rose 12.5% on May 28 (same source).
 
 ## Prevailing narrative
-**Framing: a dividend-paying protein staple in a turnaround, where the market wants proof of volume recovery and FY27 margin.** S&P Global (Oct) showed 10 analysts: 1 Strong Buy, 2 Buy, 7 Hold, 0 Sell; targets $23 low, $25 median, $25.31 average, $29 high ([StockAnalysis](https://stockanalysis.com/stocks/hrl/forecast/)). Recent moves: Barclays Buy $28 (from $30), Exane BNP Hold $23 (from $26), Goldman Buy $29, BofA Hold $24 (same page). MarketBeat cites a $25.43 consensus target (Nov 11; I could not open it).
+**Framing: a dividend-paying protein staple whose turnaround has been pushed out.** Pre-print, S&P Global data (Oct) showed 1 Strong Buy, 2 Buy, 7 Hold, with a $25 median target ($23-$29) ([StockAnalysis](https://stockanalysis.com/stocks/hrl/forecast/)). These targets predate the report; I found no verified post-print changes.
+
+The new guide moves the debate from whether FY27 brings a rebound to how long the Retail repair takes; management called the problems multi-year ([call](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796)).
+
 **Drivers watched:**
-1. Q4 result versus the $0.34–0.40 implied range and positive organic sales.
-2. FY27 outlook, the first with Brakebush; EPS accretion is not expected until FY28.
-3. Retail volume recovery after the -9% Q3 and earlier price increases.
-4. Pork relief versus beef costs and turkey yields.
-5. Leverage after the $700M draw and dividend coverage.
-6. Ghingo's first strategy signals and further portfolio moves.
+1. Retail volume stabilization and the revamp's pace.
+2. Q1 trough depth and the back-half recovery.
+3. Freight and fuel; Reuters links high oil to the US conflict with Iran.
+4. Pork cost normalization.
+5. Brakebush integration, leverage and interest cost.
+6. Retailer pushback on pricing.
 
 ## Bull/Bear pitches
-**Bull case: a cleaner portfolio, falling pork costs and a reset base.**
-- Exits of commodity-like businesses and a shift to value-added brands; Planters and Jennie-O ground turkey cited with strong consumption growth ([call summary](https://ca.investing.com/news/company-news/hormel-foods-corp-hrl-q3-2026-earnings-call-highlights-eps-growth-and-raised-guidance-amid--4820390)).
-- Adjusted EPS guide $1.45–1.51 (+6–10%), operating cash flow +54% in Q3, and an implied Q4 margin of about 9.0% against 7.7% a year earlier ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm); [Trend and Ticker](https://trendandticker.com/news/markets/staples/2026-12-02/hormel-hrl-q4-preview-implied-eps-0-34-to-0-40)).
-- Foodservice is growing and Brakebush roughly triples chicken sales ([WATTPoultry](https://www.wattagnet.com/business-markets/mergers-acquisitions/news/16541715/hormel-foods-completes-acquisition-of-brakebush-brothers)).
-- A 5.3% yield, a long dividend record and a forward P/E near 14.5 versus trailing 35.6 on depressed GAAP earnings ([StockAnalysis](https://stockanalysis.com/stocks/hrl/)).
+**Bull case: a reset base with cash flow and a reshaped portfolio.**
+- Q4 adjusted operating income still rose 3.2% and FY operating cash flow rose 32% ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)).
+- Foodservice and International profit grew, and International organic sales rose 13% (release).
+- Brakebush expands value-added chicken and is expected to add to EPS from 2028 ([call](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796)).
+- A 61-year dividend-increase record and $1.0B of year-end cash ([release](https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html)).
 
-**Bear case: volume erosion, a stretched balance sheet and slow payback.**
-- Retail volume fell 9% in Q3 and organic sales were down about 2%; guidance was cut on sales in August and the stock fell 10% ([Q3 release](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000053/hormelearningsreleaseq32026.htm); [Earnings Watcher](https://earnings-watcher.com/wiki/hrl-implied-move)).
-- Brakebush costs about $1.055B for roughly $1.2B of sales and is not EPS-accretive until FY28, funded partly by a new $700M term loan ([8-K](https://www.sec.gov/Archives/edgar/data/0000048465/000110465926112101/tm2626547d1_ex99-1.htm); [8-K](https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000065/hrl-20261113.htm)).
-- Beef costs, freight and turkey yield pressure; Q3 also carried impairments, a $37.5M antitrust settlement and restructuring charges (Q3 release; call summary).
-- Consensus is mostly Hold (7 of 10) and the CEO transition came after an interim period ([StockAnalysis](https://stockanalysis.com/stocks/hrl/forecast/)).
+**Bear case: eroding Retail, lower earnings and slow payback.**
+- Retail volume -8% and adjusted segment profit -22% in Q4 (release).
+- FY27 adjusted EPS is guided below FY26 at the midpoint and well under consensus ([Reuters](https://kelo.com/2026/12/03/hormel-foods-warns-of-retail-segment-pressure-and-fuel-hit-in-2027-shares-tumble/)).
+- Higher interest, tax rate and Brakebush dilution weigh ([call](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796)).
+- The recovery is weighted to the second half, and analysts challenged the Retail assumptions behind it ([call](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-hormel-foods-q4-2026-misses-estimates-as-shares-slide-93CH-4993796)).
 
 ## Questions to dig into
-- What FY27 sales and EPS range will management give, and how much does Brakebush contribute?
-- Is Retail volume stabilizing, and how much was pricing-driven?
-- How much do pork savings offset beef and freight?
-- What is net leverage after the Brakebush financing, and how will the 2027 notes be refinanced?
-- Will Ghingo reaffirm the 2–3% and 5–7% long-term targets? (Not verified in primary documents.)
+- How low is Q1, and what supports the back half?
+- How much of FY27 sales is Brakebush versus the 53rd week?
+- What is net leverage after the acquisition (not disclosed in the release)?
+- What would restore Retail volume?
 
-*Research summary, not investment advice. Several sources are secondary aggregators and were not cross-checked against filings. Analyst data is as reported by cited outlets; market cap is from secondary snapshots.*
+*Research summary, not investment advice. Call details rely on third-party transcript pages (one AI-generated); the Dec 3 close was not verified.*
