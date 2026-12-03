@@ -81,3 +81,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-02,CBRL,none,EARN_POST,not_candidate,"Cap ~$0.97B stale Sep; below $1B floor; not analyzed"
 2026-12-02,PHR,none,EARN_POST,not_candidate,"Cap ~$0.76B Nov; below $1B floor; not analyzed"
 2026-12-02,VOL-screen,none,VOL,unverified,"No price-history source to compute 2-sigma; not tested"
+2026-12-03,RY,update,EARN_POST,ok,Reported Dec 3; Q4 adj EPS C$4.13 vs ~C$4.14 est; div +7%; -0.2%; cap ~US$256.8B aggregator; close unverified
