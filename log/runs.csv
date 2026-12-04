@@ -124,3 +124,40 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,EARN_PRE-screen,none,EARN_PRE,not_candidate,No US-listed >=$1B company confirmed for Fri Dec 4 (aggregator-based; WWB listing unconfirmed)
 2026-12-03,VOL-screen,none,VOL,unverified,No price-history source to compute 2-sigma; not tested
 2026-12-04,TOL,baseline,EARN_PRE,ok,Q4 due Dec 7 AMC per company notice https://investors.tollbrothers.com/news-and-events/press-releases/2026/11-10-2026-213031044; cap ~$13.3B at Dec 3 close; Dec 4 close unverified
+2026-12-04,RY,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,TD,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,CM,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,VEEV,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,KR,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,DG,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,ULTA,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,IOT,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,DOCU,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,BF.B,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,GWRE,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,HRL,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,COO,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,S,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,VSXY,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,TTAN,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,SAIC,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,PATH,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,AGX,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,DOOO,none,EARN_POST,skipped,Reported Dec 3; already analyzed Dec 3 for this release
+2026-12-04,PVH,none,EARN_POST,skipped,Reported Dec 3; deferred_cap logged Dec 3 for this release; not treated as a new trigger
+2026-12-04,IDT,none,EARN_POST,skipped,Reported Dec 3; deferred_cap logged Dec 3 for this release; not treated as a new trigger
+2026-12-04,WLTH,none,EARN_POST,skipped,Reported Dec 3; deferred_cap logged Dec 3 for this release; not treated as a new trigger
+2026-12-04,PD,none,EARN_POST,skipped,Reported Dec 3; deferred_cap logged Dec 3 for this release; not treated as a new trigger
+2026-12-04,REX,none,EARN_POST,skipped,Reported Dec 3; deferred_cap logged Dec 3 for this release; not treated as a new trigger
+2026-12-04,ODC,none,EARN_PRE,unverified,Reports Dec 7 AMC (company notice via StockTitan) but cap vs $1B floor unresolved: ~$0.96B-$1.10B on stale quotes (Oct 23-Nov 27)
+2026-12-04,MOMO,none,EARN_PRE,not_candidate,"Reports Dec 7; cap ~$0.60B (companiesmarketcap, late Nov); below floor"
+2026-12-04,SGU,none,EARN_PRE,unverified,Reports Dec 7 AMC; market cap not checked
+2026-12-04,FIZZ,none,EARN_POST,unverified,Preview said results due Dec 3 (Investing.com Dec 2); no release found; cap ~$3.5B unverified
+2026-12-04,HUBG,none,EARN_POST,unverified,Aggregator listed Dec 3 report; no company release found
+2026-12-04,DRVN,none,EARN_POST,unverified,Aggregator listed Dec 4 report; no company release found
+2026-12-04,KT,none,EARN_POST,unverified,Aggregator listed Dec 4 report; no company release found
+2026-12-04,NVDA,none,VOL,not_candidate,-7.81% (Motley Fool) vs 2-sigma >=~10% bounded from 50 of 60 prior returns (https://stockanalysis.com/stocks/nvda/history/); series not cross-checked
+2026-12-04,VOL-screen,none,VOL,unverified,"No source giving 60-day returns for the universe; only NVDA tested; large Dec 4 semiconductor sell-off (e.g. AMD, AVGO about -8%) not tested"
+2026-12-04,ASAN,none,EARN_POST,skipped,"Coverage gap: reported ~Nov 30/Dec 1, missed by earlier run; outside today's window; cap not checked"
+2026-12-04,CXM,none,EARN_POST,skipped,"Coverage gap: reported ~Dec 2, missed by earlier run; outside today's window; cap not checked"
+2026-12-04,DAY-TOTAL,none,none,ok,1 new baseline; 0 updates; 0 deferred_cap
