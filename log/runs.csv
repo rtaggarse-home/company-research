@@ -123,3 +123,4 @@ date,ticker,run_type,triggers,result,notes
 2026-12-03,HUBG,none,EARN_POST,unverified,Aggregator listed Dec 3 report; no company release found
 2026-12-03,EARN_PRE-screen,none,EARN_PRE,not_candidate,No US-listed >=$1B company confirmed for Fri Dec 4 (aggregator-based; WWB listing unconfirmed)
 2026-12-03,VOL-screen,none,VOL,unverified,No price-history source to compute 2-sigma; not tested
+2026-12-04,TOL,baseline,EARN_PRE,ok,Q4 due Dec 7 AMC per company notice https://investors.tollbrothers.com/news-and-events/press-releases/2026/11-10-2026-213031044; cap ~$13.3B at Dec 3 close; Dec 4 close unverified

@@ -1,0 +1,17 @@
+{
+  "ticker": "TOL",
+  "name": "Toll Brothers, Inc.",
+  "industry": "us-homebuilding",
+  "first_analyzed": "2026-12-04",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {
+      "date": "2026-12-04",
+      "type": "baseline",
+      "triggers": [
+        "EARN_PRE"
+      ],
+      "version_file": "versions/2026-12-04.md"
+    }
+  ]
+}
