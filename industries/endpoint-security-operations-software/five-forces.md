@@ -1,5 +1,5 @@
 # Industry: Endpoint Security and Security-Operations Software — Five Forces
-**Version:** BASELINE 2026-12-03 · **Used by:** S · **Refresh by:** 2027-03-03
+**Version:** BASELINE 2026-12-03 · **Used by:** S, CRWD · **Refresh by:** 2027-03-03
 
 Scope: AI-driven endpoint, cloud, identity and security-data (SIEM) platforms with managed detection services, sold by subscription, largely through partners.
 
