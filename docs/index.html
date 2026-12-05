@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Company Research</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <nav class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">◎</span>
+        <span class="brand-name">Company Research</span>
+      </div>
+      <a href="#/" class="nav-link" data-route="/">Dashboard</a>
+      <a href="#/companies" class="nav-link" data-route="/companies">Companies</a>
+      <a href="#/industries" class="nav-link" data-route="/industries">Industries</a>
+      <a href="#/log" class="nav-link" data-route="/log">Activity Log</a>
+      <div class="sidebar-footer">
+        <a href="https://github.com/rtaggarse-home/company-research" target="_blank" rel="noopener">Source repo ↗</a>
+        <div id="repo-status" class="repo-status">Loading repo data…</div>
+      </div>
+    </nav>
+    <main class="content">
+      <div id="view"></div>
+    </main>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>
