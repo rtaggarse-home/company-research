@@ -948,20 +948,143 @@ async function loadMapData() {
     return { id: ticker, name: meta.name || ticker, industry: meta.industry || "" };
   });
 
-  const links = [];
+  const n = tickers.length;
+  const simMatrix = Array.from({ length: n }, () => new Array(n).fill(1));
   const neighborsByTicker = new Map(tickers.map((t) => [t, []]));
-  for (let i = 0; i < tickers.length; i++) {
-    for (let j = i + 1; j < tickers.length; j++) {
+  for (let i = 0; i < n; i++) {
+    for (let j = i + 1; j < n; j++) {
       const sim = cosineSim(vectors[i], vectors[j]);
+      simMatrix[i][j] = sim;
+      simMatrix[j][i] = sim;
       neighborsByTicker.get(tickers[i]).push({ ticker: tickers[j], sim });
       neighborsByTicker.get(tickers[j]).push({ ticker: tickers[i], sim });
-      if (sim > 0.03) links.push({ source: tickers[i], target: tickers[j], value: sim });
     }
   }
   neighborsByTicker.forEach((list) => list.sort((a, b) => b.sim - a.sim));
 
-  state.mapData = { nodes, links, neighborsByTicker };
+  const { x, y } = computeSimilarityLayout(simMatrix);
+  nodes.forEach((node, i) => {
+    node.mdsX = x[i];
+    node.mdsY = y[i];
+  });
+
+  state.mapData = { nodes, neighborsByTicker };
   return state.mapData;
+}
+
+// Symmetric eigendecomposition via the classic cyclic Jacobi rotation method.
+// Simple and numerically stable for the small (tens of companies) matrices here.
+function jacobiEigenDecomposition(matrix, n, maxSweeps = 100, tol = 1e-9) {
+  const a = matrix.map((row) => row.slice());
+  const v = Array.from({ length: n }, (_, i) => Array.from({ length: n }, (_, j) => (i === j ? 1 : 0)));
+
+  for (let sweep = 0; sweep < maxSweeps; sweep++) {
+    let off = 0;
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) off += a[i][j] * a[i][j];
+    if (off < tol) break;
+
+    for (let p = 0; p < n; p++) {
+      for (let q = p + 1; q < n; q++) {
+        if (Math.abs(a[p][q]) < 1e-12) continue;
+        const theta = (a[q][q] - a[p][p]) / (2 * a[p][q]);
+        const t = (theta >= 0 ? 1 : -1) / (Math.abs(theta) + Math.sqrt(theta * theta + 1));
+        const c = 1 / Math.sqrt(t * t + 1);
+        const s = t * c;
+        const app = a[p][p], aqq = a[q][q], apq = a[p][q];
+        a[p][p] = c * c * app - 2 * s * c * apq + s * s * aqq;
+        a[q][q] = s * s * app + 2 * s * c * apq + c * c * aqq;
+        a[p][q] = 0;
+        a[q][p] = 0;
+        for (let k = 0; k < n; k++) {
+          if (k !== p && k !== q) {
+            const akp = a[k][p], akq = a[k][q];
+            a[k][p] = c * akp - s * akq;
+            a[p][k] = a[k][p];
+            a[k][q] = s * akp + c * akq;
+            a[q][k] = a[k][q];
+          }
+        }
+        for (let k = 0; k < n; k++) {
+          const vkp = v[k][p], vkq = v[k][q];
+          v[k][p] = c * vkp - s * vkq;
+          v[k][q] = s * vkp + c * vkq;
+        }
+      }
+    }
+  }
+
+  const eigenvalues = a.map((row, i) => row[i]);
+  return { eigenvalues, eigenvectors: v }; // eigenvectors[:,k] corresponds to eigenvalues[k]
+}
+
+// Classical (Torgerson) MDS: finds 2D coordinates whose Euclidean distances best
+// approximate the input dissimilarities, over every pair — not just linked neighbors.
+// Used only as a well-centered starting point for the SMACOF refinement below: the
+// eigen-based criterion it optimizes isn't quite the same as "match these distances,"
+// and tends to understate similarity structure in sparse, high-dimensional text data.
+function classicalMds(simMatrix) {
+  const n = simMatrix.length;
+  const dist2 = simMatrix.map((row) => row.map((s) => Math.pow(1 - s, 2)));
+
+  const rowMean = dist2.map((row) => row.reduce((a, b) => a + b, 0) / n);
+  const grandMean = rowMean.reduce((a, b) => a + b, 0) / n;
+
+  const b = Array.from({ length: n }, (_, i) =>
+    Array.from({ length: n }, (_, j) => -0.5 * (dist2[i][j] - rowMean[i] - rowMean[j] + grandMean))
+  );
+
+  const { eigenvalues, eigenvectors } = jacobiEigenDecomposition(b, n);
+  const order = eigenvalues
+    .map((val, idx) => ({ val, idx }))
+    .sort((a, c) => c.val - a.val);
+  const [i1, i2] = [order[0].idx, order[1] ? order[1].idx : order[0].idx];
+  const scale1 = Math.sqrt(Math.max(eigenvalues[i1], 0));
+  const scale2 = Math.sqrt(Math.max(eigenvalues[i2], 0));
+
+  return {
+    x: eigenvectors.map((row) => row[i1] * scale1),
+    y: eigenvectors.map((row) => row[i2] * scale2),
+  };
+}
+
+// SMACOF (stress majorization): iteratively moves points to directly minimize the
+// mismatch between plotted distance and target dissimilarity for every pair, which
+// is the actual property we want ("closer = more similar") rather than a proxy for it.
+function smacofRefine(dissim, x0, y0, iterations = 300) {
+  const n = dissim.length;
+  let x = x0.slice();
+  let y = y0.slice();
+  for (let it = 0; it < iterations; it++) {
+    const d = Array.from({ length: n }, () => new Array(n).fill(0));
+    for (let i = 0; i < n; i++) {
+      for (let j = 0; j < n; j++) {
+        if (i === j) continue;
+        d[i][j] = Math.max(Math.hypot(x[i] - x[j], y[i] - y[j]), 1e-9);
+      }
+    }
+    const nx = new Array(n).fill(0);
+    const ny = new Array(n).fill(0);
+    for (let i = 0; i < n; i++) {
+      let sx = 0, sy = 0;
+      for (let j = 0; j < n; j++) {
+        if (i === j) continue;
+        const w = dissim[i][j] / d[i][j];
+        sx += w * (x[i] - x[j]);
+        sy += w * (y[i] - y[j]);
+      }
+      nx[i] = sx / n;
+      ny[i] = sy / n;
+    }
+    x = nx;
+    y = ny;
+  }
+  return { x, y };
+}
+
+function computeSimilarityLayout(simMatrix) {
+  const seed = classicalMds(simMatrix);
+  const dissim = simMatrix.map((row) => row.map((s) => 1 - s));
+  return smacofRefine(dissim, seed.x, seed.y);
 }
 
 async function renderMap() {
@@ -971,17 +1094,13 @@ async function renderMap() {
     el(
       "p",
       { class: "page-subtitle" },
-      "Position is driven by text similarity of each company's Snapshot, Five Forces verdict and Prevailing narrative — closer dots mean more similar businesses. Dot color is a loose industry tag (several industries can share a color; hover a dot for its exact one)."
+      "Position is computed with multidimensional scaling (MDS) over text similarity of each company's Snapshot, Five Forces verdict and Prevailing narrative, so on-screen distance between any two dots approximates how different their businesses are — not just an approximate pull toward near neighbors. Dot color is a loose industry tag (several industries can share a color; hover a dot for its exact one)."
     )
   );
   const wrap = el("div", { class: "map-wrap" });
   root.appendChild(wrap);
   root.appendChild(
-    el(
-      "div",
-      { class: "map-caption" },
-      "Drag a dot to move it, scroll or pinch to zoom, click to open the company page."
-    )
+    el("div", { class: "map-caption" }, "Scroll or pinch to zoom, click a dot to open the company page.")
   );
   setView(root);
 
@@ -995,60 +1114,51 @@ async function renderMap() {
 
   const width = wrap.clientWidth || 900;
   const height = wrap.clientHeight || 640;
+  const pad = 40;
   const color = d3.scaleOrdinal(d3.schemeTableau10);
+  const nodes = data.nodes.map((n) => ({ ...n }));
 
-  const nodes = data.nodes;
-  const links = data.links;
-  const alreadyPositioned = nodes.length && nodes[0].x != null;
+  // Fit the MDS coordinates into the canvas uniformly (same factor on both axes,
+  // so relative distances — the whole point of MDS — aren't distorted).
+  const xs = nodes.map((n) => n.mdsX);
+  const ys = nodes.map((n) => n.mdsY);
+  const rangeX = Math.max(...xs) - Math.min(...xs) || 1;
+  const rangeY = Math.max(...ys) - Math.min(...ys) || 1;
+  const scale = Math.min((width - 2 * pad) / rangeX, (height - 2 * pad) / rangeY);
+  const midX = (Math.max(...xs) + Math.min(...xs)) / 2;
+  const midY = (Math.max(...ys) + Math.min(...ys)) / 2;
+  nodes.forEach((node) => {
+    node.x = width / 2 + (node.mdsX - midX) * scale;
+    node.y = height / 2 + (node.mdsY - midY) * scale;
+  });
+
+  // Settle only enough to resolve overlapping dots/labels, pinned toward the true
+  // MDS position so the faithful layout isn't meaningfully disturbed.
+  const settle = d3
+    .forceSimulation(nodes)
+    .force("x", d3.forceX((d) => d.x).strength(0.9))
+    .force("y", d3.forceY((d) => d.y).strength(0.9))
+    .force("collide", d3.forceCollide(14))
+    .stop();
+  for (let i = 0; i < 150; i++) settle.tick();
+  nodes.forEach((d) => {
+    d.x = Math.max(pad / 2, Math.min(width - pad / 2, d.x));
+    d.y = Math.max(pad / 2, Math.min(height - pad / 2, d.y));
+  });
 
   const svg = d3.select(wrap).append("svg").attr("viewBox", `0 0 ${width} ${height}`);
   const g = svg.append("g");
-  svg.call(
-    d3.zoom().scaleExtent([0.3, 5]).on("zoom", (event) => g.attr("transform", event.transform))
-  );
+  svg.call(d3.zoom().scaleExtent([0.3, 5]).on("zoom", (event) => g.attr("transform", event.transform)));
 
   const tooltip = el("div", { class: "map-tooltip" });
   wrap.appendChild(tooltip);
-
-  const simulation = d3
-    .forceSimulation(nodes)
-    .force(
-      "link",
-      d3
-        .forceLink(links)
-        .id((d) => d.id)
-        .distance((l) => 40 + (1 - l.value) * 260)
-        .strength((l) => Math.pow(l.value, 2) * 0.9)
-    )
-    .force("charge", d3.forceManyBody().strength(-140))
-    .force("collide", d3.forceCollide(22))
-    .force("center", d3.forceCenter(width / 2, height / 2));
-
-  if (alreadyPositioned) simulation.alpha(0.3);
 
   const nodeSel = g
     .selectAll("g.map-node")
     .data(nodes)
     .join("g")
     .attr("class", "map-node")
-    .call(
-      d3
-        .drag()
-        .on("start", (event, d) => {
-          if (!event.active) simulation.alphaTarget(0.25).restart();
-          d.fx = d.x;
-          d.fy = d.y;
-        })
-        .on("drag", (event, d) => {
-          d.fx = event.x;
-          d.fy = event.y;
-        })
-        .on("end", (event, d) => {
-          if (!event.active) simulation.alphaTarget(0);
-          d.fx = null;
-          d.fy = null;
-        })
-    )
+    .attr("transform", (d) => `translate(${d.x},${d.y})`)
     .on("click", (event, d) => {
       location.hash = `#/company/${encodeURIComponent(d.id)}`;
     })
@@ -1078,14 +1188,6 @@ async function renderMap() {
 
   nodeSel.append("circle").attr("r", 8).attr("fill", (d) => color(d.industry));
   nodeSel.append("text").attr("dy", -12).attr("text-anchor", "middle").text((d) => d.id);
-
-  simulation.on("tick", () => {
-    nodes.forEach((d) => {
-      d.x = Math.max(16, Math.min(width - 16, d.x));
-      d.y = Math.max(16, Math.min(height - 16, d.y));
-    });
-    nodeSel.attr("transform", (d) => `translate(${d.x},${d.y})`);
-  });
 }
 
 /* ---------------- router ---------------- */
