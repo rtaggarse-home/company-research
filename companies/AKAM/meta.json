@@ -1,0 +1,17 @@
+{
+  "ticker": "AKAM",
+  "name": "Akamai Technologies",
+  "industry": "edge-cloud-network-and-application-security",
+  "first_analyzed": "2026-12-05",
+  "last_vol_trigger_quarter": null,
+  "runs": [
+    {
+      "date": "2026-12-05",
+      "type": "baseline",
+      "triggers": [
+        "MANUAL_REQUEST"
+      ],
+      "version_file": "versions/2026-12-05.md"
+    }
+  ]
+}
