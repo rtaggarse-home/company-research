@@ -21,6 +21,7 @@ const state = {
   latestLogDate: null,
   loaded: false,
   loadError: null,
+  mapData: null, // computed once per session by loadMapData()
 };
 
 const priceCache = new Map(); // ticker -> {loading, data, error}
@@ -855,6 +856,238 @@ function renderLog() {
   setView(root);
 }
 
+/* ---------------- similarity map ---------------- */
+
+// Generic English stopwords. No finance-specific list needed: TF-IDF's IDF term
+// already downweights words that show up in nearly every write-up (e.g. "revenue").
+const STOPWORDS = new Set([
+  "the", "a", "an", "and", "or", "but", "if", "then", "else", "for", "to", "of", "in", "on", "at", "by",
+  "with", "from", "as", "is", "are", "was", "were", "be", "been", "being", "this", "that", "these", "those",
+  "it", "its", "their", "them", "they", "he", "she", "his", "her", "we", "our", "you", "your", "i", "not",
+  "no", "so", "than", "too", "very", "can", "will", "would", "could", "should", "may", "might", "must",
+  "shall", "do", "does", "did", "has", "have", "had", "about", "into", "over", "under", "after", "before",
+  "between", "per", "via", "also", "more", "most", "such", "own", "same", "other", "some", "any", "each",
+  "which", "who", "whom", "what", "when", "where", "why", "how", "there", "here", "out", "up", "down", "off",
+  "again", "further", "once", "only", "just", "both", "few", "while", "during", "above", "below", "because",
+  "all", "one", "two", "three", "first", "second", "third", "year", "years", "company", "companys",
+]);
+
+function tokenize(text) {
+  const matches = text.toLowerCase().match(/[a-z]{3,}/g) || [];
+  return matches.filter((w) => !STOPWORDS.has(w));
+}
+
+function cleanForSimilarity(text) {
+  return (text || "")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/[|*_`#>]/g, " ");
+}
+
+function findSection(sections, pattern) {
+  const s = sections.find((sec) => pattern.test(sec.heading));
+  return s ? s.body : "";
+}
+
+function buildSimilarityText(doc, fallback) {
+  const snapshot = findSection(doc.sections, /^snapshot$/i);
+  const fiveForces = findSection(doc.sections, /five forces/i);
+  const verdictMatch = fiveForces.match(/\*\*Verdict:\*\*\s*(.+)/);
+  const narrative = findSection(doc.sections, /prevailing narrative/i);
+  const text = [snapshot, verdictMatch ? verdictMatch[1] : "", narrative].join(" ").trim();
+  return cleanForSimilarity(text || fallback);
+}
+
+function buildTfidfVectors(tokenLists) {
+  const df = new Map();
+  tokenLists.forEach((tokens) => {
+    new Set(tokens).forEach((t) => df.set(t, (df.get(t) || 0) + 1));
+  });
+  const N = tokenLists.length;
+  return tokenLists.map((tokens) => {
+    const tf = new Map();
+    tokens.forEach((t) => tf.set(t, (tf.get(t) || 0) + 1));
+    const vec = new Map();
+    tf.forEach((count, term) => {
+      const idf = Math.log((N + 1) / (df.get(term) + 1)) + 1;
+      vec.set(term, (count / tokens.length) * idf);
+    });
+    return vec;
+  });
+}
+
+function cosineSim(vecA, vecB) {
+  let dot = 0, normA = 0, normB = 0;
+  vecA.forEach((v, k) => {
+    normA += v * v;
+    if (vecB.has(k)) dot += v * vecB.get(k);
+  });
+  vecB.forEach((v) => (normB += v * v));
+  if (!normA || !normB) return 0;
+  return dot / (Math.sqrt(normA) * Math.sqrt(normB));
+}
+
+async function loadMapData() {
+  const tickers = [...state.companies.keys()].sort();
+  const texts = await Promise.all(
+    tickers.map(async (ticker) => {
+      const meta = state.companies.get(ticker);
+      const fallback = `${meta.name || ""} ${(meta.industry || "").replace(/-/g, " ")}`;
+      try {
+        const md = await fetchRawText(`companies/${ticker}/current.md`);
+        return buildSimilarityText(parseDocument(md), fallback);
+      } catch (err) {
+        return cleanForSimilarity(fallback);
+      }
+    })
+  );
+  const vectors = buildTfidfVectors(texts.map(tokenize));
+
+  const nodes = tickers.map((ticker) => {
+    const meta = state.companies.get(ticker);
+    return { id: ticker, name: meta.name || ticker, industry: meta.industry || "" };
+  });
+
+  const links = [];
+  const neighborsByTicker = new Map(tickers.map((t) => [t, []]));
+  for (let i = 0; i < tickers.length; i++) {
+    for (let j = i + 1; j < tickers.length; j++) {
+      const sim = cosineSim(vectors[i], vectors[j]);
+      neighborsByTicker.get(tickers[i]).push({ ticker: tickers[j], sim });
+      neighborsByTicker.get(tickers[j]).push({ ticker: tickers[i], sim });
+      if (sim > 0.03) links.push({ source: tickers[i], target: tickers[j], value: sim });
+    }
+  }
+  neighborsByTicker.forEach((list) => list.sort((a, b) => b.sim - a.sim));
+
+  state.mapData = { nodes, links, neighborsByTicker };
+  return state.mapData;
+}
+
+async function renderMap() {
+  const root = el("div");
+  root.appendChild(el("h1", { class: "page-title" }, "Similarity Map"));
+  root.appendChild(
+    el(
+      "p",
+      { class: "page-subtitle" },
+      "Position is driven by text similarity of each company's Snapshot, Five Forces verdict and Prevailing narrative — closer dots mean more similar businesses. Dot color is a loose industry tag (several industries can share a color; hover a dot for its exact one)."
+    )
+  );
+  const wrap = el("div", { class: "map-wrap" });
+  root.appendChild(wrap);
+  root.appendChild(
+    el(
+      "div",
+      { class: "map-caption" },
+      "Drag a dot to move it, scroll or pinch to zoom, click to open the company page."
+    )
+  );
+  setView(root);
+
+  let data = state.mapData;
+  if (!data) {
+    wrap.innerHTML = `<div class="loading" style="padding:24px;">Computing similarity across ${state.companies.size} companies…</div>`;
+    data = await loadMapData();
+    if (!document.body.contains(wrap)) return; // user navigated away while this awaited
+    wrap.innerHTML = "";
+  }
+
+  const width = wrap.clientWidth || 900;
+  const height = wrap.clientHeight || 640;
+  const color = d3.scaleOrdinal(d3.schemeTableau10);
+
+  const nodes = data.nodes;
+  const links = data.links;
+  const alreadyPositioned = nodes.length && nodes[0].x != null;
+
+  const svg = d3.select(wrap).append("svg").attr("viewBox", `0 0 ${width} ${height}`);
+  const g = svg.append("g");
+  svg.call(
+    d3.zoom().scaleExtent([0.3, 5]).on("zoom", (event) => g.attr("transform", event.transform))
+  );
+
+  const tooltip = el("div", { class: "map-tooltip" });
+  wrap.appendChild(tooltip);
+
+  const simulation = d3
+    .forceSimulation(nodes)
+    .force(
+      "link",
+      d3
+        .forceLink(links)
+        .id((d) => d.id)
+        .distance((l) => 40 + (1 - l.value) * 260)
+        .strength((l) => Math.pow(l.value, 2) * 0.9)
+    )
+    .force("charge", d3.forceManyBody().strength(-140))
+    .force("collide", d3.forceCollide(22))
+    .force("center", d3.forceCenter(width / 2, height / 2));
+
+  if (alreadyPositioned) simulation.alpha(0.3);
+
+  const nodeSel = g
+    .selectAll("g.map-node")
+    .data(nodes)
+    .join("g")
+    .attr("class", "map-node")
+    .call(
+      d3
+        .drag()
+        .on("start", (event, d) => {
+          if (!event.active) simulation.alphaTarget(0.25).restart();
+          d.fx = d.x;
+          d.fy = d.y;
+        })
+        .on("drag", (event, d) => {
+          d.fx = event.x;
+          d.fy = event.y;
+        })
+        .on("end", (event, d) => {
+          if (!event.active) simulation.alphaTarget(0);
+          d.fx = null;
+          d.fy = null;
+        })
+    )
+    .on("click", (event, d) => {
+      location.hash = `#/company/${encodeURIComponent(d.id)}`;
+    })
+    .on("mouseenter", (event, d) => {
+      const neighbors = (data.neighborsByTicker.get(d.id) || []).slice(0, 3);
+      tooltip.innerHTML = `
+        <div class="tt-title">${escapeHtml(d.name)} (${escapeHtml(d.id)})</div>
+        <div class="tt-dim">${escapeHtml(d.industry)}</div>
+        ${
+          neighbors.length
+            ? `<div style="margin-top:6px;">Closest: ${neighbors
+                .map((n) => `${escapeHtml(n.ticker)} (${Math.round(n.sim * 100)}%)`)
+                .join(", ")}</div>`
+            : ""
+        }
+      `;
+      tooltip.style.display = "block";
+    })
+    .on("mousemove", (event) => {
+      const rect = wrap.getBoundingClientRect();
+      tooltip.style.left = `${event.clientX - rect.left + 14}px`;
+      tooltip.style.top = `${event.clientY - rect.top + 14}px`;
+    })
+    .on("mouseleave", () => {
+      tooltip.style.display = "none";
+    });
+
+  nodeSel.append("circle").attr("r", 8).attr("fill", (d) => color(d.industry));
+  nodeSel.append("text").attr("dy", -12).attr("text-anchor", "middle").text((d) => d.id);
+
+  simulation.on("tick", () => {
+    nodes.forEach((d) => {
+      d.x = Math.max(16, Math.min(width - 16, d.x));
+      d.y = Math.max(16, Math.min(height - 16, d.y));
+    });
+    nodeSel.attr("transform", (d) => `translate(${d.x},${d.y})`);
+  });
+}
+
 /* ---------------- router ---------------- */
 
 function setActiveNav(route) {
@@ -887,6 +1120,9 @@ async function handleRoute() {
   } else if (parts[0] === "industry" && parts[1]) {
     setActiveNav("/industries");
     await renderIndustryDetail(decodeURIComponent(parts[1]));
+  } else if (parts[0] === "map") {
+    setActiveNav("/map");
+    await renderMap();
   } else if (parts[0] === "log") {
     setActiveNav("/log");
     renderLog();
